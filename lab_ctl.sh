@@ -5,7 +5,8 @@ export PATH="$HOME/.cargo/bin:$PATH"
 SO=$(find "$HOME/axyl-lab/libclang" -name 'libclang*.so*' | head -1)
 export LIBCLANG_PATH="$(dirname "$SO")" BINDGEN_EXTRA_CLANG_ARGS="-I$(gcc -print-file-name=include)" CARGO_BUILD_JOBS=4
 SELF="$(realpath "$0")"
-cd "$HOME/axyl-lab/axyl/etc/test-network" || exit 1
+TREE="$(cat "$HOME/axyl-lab/current" 2>/dev/null || echo axyl)"  # which checkout to drive: axyl (main) or axyl-mainnet
+cd "$HOME/axyl-lab/$TREE/etc/test-network" || exit 1
 V=local-validators
 case "$1" in
   kill)  # SIGKILL on purpose: a crash, with no graceful shutdown
@@ -15,6 +16,10 @@ case "$1" in
     echo "restart requested for validator index $2" ;;
   _run)
     ./local-testnet.sh --start-validator "$2" > "/tmp/restart_$2.log" 2>&1 ;;
+  freeze)  # SIGSTOP: the process stays alive and holds its sockets, but does nothing
+    P="$V/validator-$(($2 + 1)).pid"; kill -STOP "$(cat "$P")" && echo "froze validator index $2" ;;
+  thaw)
+    P="$V/validator-$(($2 + 1)).pid"; kill -CONT "$(cat "$P")" && echo "thawed validator index $2" ;;
   term)  # graceful stop: SIGTERM, wait for exit
     P="$V/validator-$(($2 + 1)).pid"; PID="$(cat "$P")"; kill "$PID"; while kill -0 "$PID" 2>/dev/null; do sleep 1; done; rm -f "$P"; echo "stopped validator index $2" ;;
   reset)  # wipe the local lab network and start a fresh genesis

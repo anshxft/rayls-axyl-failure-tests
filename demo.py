@@ -54,6 +54,28 @@ def conflict(i):
     print(f"balance moved by exactly one payment + fee on all nodes: {all(r['balance_delta_ok'].values())}")
 
 
+def lost(target, watch=90):
+    """Send one payment straight to validator `target` (frozen in the video) and report what the chain does with it."""
+    ref = H.NODES[0]
+    nonce = int(H.rpc(ref, "eth_getTransactionCount", H.KEY["address"], "latest"), 16)
+    (raw, h), = H.presign(ref, nonce, 1)
+    t0 = time.time()
+    try:
+        H.rpc(H.NODES[int(target)], "eth_sendRawTransaction", raw, timeout=5)
+        print(f"accepted, hash {h[:18]}...", flush=True)
+    except Exception as e:
+        print(f"no answer: {type(e).__name__} after {time.time() - t0:.1f} s. The wallet cannot tell if it was sent.", flush=True)
+    while time.time() - t0 < watch:
+        time.sleep(15)
+        r = H.rpc(ref, "eth_getTransactionReceipt", h)
+        n = int(H.rpc(ref, "eth_getTransactionCount", H.KEY["address"], "latest"), 16)
+        if r:
+            print(f"SETTLED in block {int(r['blockNumber'], 16)}, {time.time() - t0:.0f} s after send", flush=True)
+            return
+        print(f"{time.time() - t0:.0f} s: no receipt on the network, account nonce still {n}", flush=True)
+    print(f"LOST: no receipt after {watch} s, nonce unchanged ({nonce}). The payment never reached a block.", flush=True)
+
+
 def agree():
     import faults as F
     top = min(H.alive(u) for u in H.NODES)
@@ -68,4 +90,7 @@ def agree():
 
 if __name__ == "__main__":
     cmd = sys.argv[1]
-    pay(sys.argv[2]) if cmd == "pay" else conflict(int(sys.argv[2]) if len(sys.argv) > 2 else 0) if cmd == "conflict" else agree()
+    if cmd == "lost":
+        lost(sys.argv[2])
+    else:
+        pay(sys.argv[2]) if cmd == "pay" else conflict(int(sys.argv[2]) if len(sys.argv) > 2 else 0) if cmd == "conflict" else agree()

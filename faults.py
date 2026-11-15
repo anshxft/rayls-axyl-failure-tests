@@ -69,11 +69,12 @@ def author_index():
     raise RuntimeError(f"coinbase {miner} not among {addrs}")
 
 
-def trial(label, kill, submit, n, kill_at, restart_at, wait):
+def trial(label, kill, submit, n, kill_at, restart_at, wait, verbs=("kill", "start")):
+    """verbs: how the fault is applied and removed, ("kill", "start") for a crash or ("freeze", "thaw") for a hang."""
     stop, tl = threading.Event(), []
     th = threading.Thread(target=timeline, args=(stop, tl), daemon=True); th.start()
     start_h = H.alive(H.NODES[submit])
-    hooks = {kill_at: lambda: [ctl("kill", k) for k in kill], restart_at: lambda: [ctl("start", k) for k in kill]}
+    hooks = {kill_at: lambda: [ctl(verbs[0], k) for k in kill], restart_at: lambda: [ctl(verbs[1], k) for k in kill]}
     out = H.run(label, n, 2.0, submit=submit, wait=wait, hooks=hooks)
     recovered_s, hs = wait_all_up()
     stop.set(); th.join()

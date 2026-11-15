@@ -69,6 +69,25 @@ def check_restart(rows):
     return [f"{r['label']}: {r['verdict']}" for r in rows if r["verdict"] != "match"]
 
 
+def check_lost_payment(run):
+    """Z4: the payment sent to a frozen node never settled, its nonce was never used, and the nodes agree."""
+    bad = []
+    if run["settled_after_thaw"]:
+        bad.append(f"{run['label']}: payment settled")
+    if set(run["nonce_after"].values()) != {run["nonce_before"]}:
+        bad.append(f"{run['label']}: nonce moved or nodes disagree")
+    if "error" not in run["send_while_frozen"]:
+        bad.append(f"{run['label']}: frozen node answered the send")
+    if run["fork_check"]["hash_mismatches"]:
+        bad.append(f"{run['label']}: block hash mismatches")
+    return bad
+
+
+def check_long_freeze(run):
+    """Z5: up to the thawed node's own height, every sampled block matches the network."""
+    return [f"{run['label']}: hash mismatches {run['hash_mismatches'][:3]}"] if run["hash_mismatches"] else []
+
+
 def check_all():
     A, B, C, DE = load("A_control_run*.json"), load("B_one_down_run*.json"), load("C_author_down_run*.json"), load("DE_quorum_lost_run*.json")
     F = load("F_conflict.json")[0]
@@ -80,6 +99,14 @@ def check_all():
     bad += check_conflict(F) + check_restart(R)
     for x in G:
         bad += check_testnet(x)
+    Z1, Z2, Z3 = load("Z1_one_frozen_run*.json"), load("Z2_author_frozen_run*.json"), load("Z3_two_frozen_run*.json")
+    Z4, Z5 = load("Z4_send_to_frozen_run*.json"), load("Z5_long_freeze_run1.json")
+    for x in Z1 + Z2 + Z3:
+        bad += check_fault_run(x)
+    for x in Z4:
+        bad += check_lost_payment(x)
+    for x in Z5:
+        bad += check_long_freeze(x)
     a_lat = [latency(r) for x in A for r in x["records"]]
     phase = lambda runs, p: {"payments": sum(x["summary"][p]["payments"] for x in runs), "settled": sum(x["summary"][p]["settled"] for x in runs), "rejected_at_submit": sum(x["summary"][p]["rejected_at_submit"] for x in runs),
                              "median_of_run_medians_s": S.median(x["summary"][p]["median_s"] for x in runs), "max_s": max(x["summary"][p]["max_s"] for x in runs)}
@@ -96,6 +123,13 @@ def check_all():
         "G_testnet": {"payments": len(g_lat), "settled": sum(1 for x in G for r in x["records"] if r.get("status") == 1), "median_s": round(S.median(g_lat), 2), "p95_s": round(g_lat[int(len(g_lat) * .95)], 2), "min_s": round(g_lat[0], 2), "max_s": round(g_lat[-1], 2),
                       "under_1s": sum(x < 1 for x in g_lat), "rpc_rtt_median_s": round(rtt, 3), "median_minus_one_rtt_s": round(S.median(g_lat) - rtt, 2), "new_head_gap_median_s": round(S.median(heads), 2)},
         "restart": {"trials": len(R), "match": sum(r["verdict"] == "match" for r in R), "downtimes_s": sorted({r["downtime_s"] for r in R})},
+        "Z1_one_frozen": {"runs": len(Z1), "longest_stall_s": max(x["summary"]["longest_chain_stall_s"] for x in Z1), **{p: phase(Z1, p) for p in ("before", "during", "after")}},
+        "Z2_author_frozen": {"runs": len(Z2), "longest_stall_s": max(x["summary"]["longest_chain_stall_s"] for x in Z2), **{p: phase(Z2, p) for p in ("before", "during", "after")}},
+        "Z3_two_frozen": {"runs": len(Z3), "stalls_s": [x["summary"]["longest_chain_stall_s"] for x in Z3], **{p: phase(Z3, p) for p in ("before", "during", "after")}},
+        "Z4_send_to_frozen": {"trials": len(Z4), "settled": sum(x["settled_after_thaw"] for x in Z4), "client_error": sorted({x["send_while_frozen"].get("error", "none")[:40] for x in Z4}),
+                              "client_wait_s": max(x["send_while_frozen"]["s"] for x in Z4), "nonce_unchanged": sum(set(x["nonce_after"].values()) == {x["nonce_before"]} for x in Z4)},
+        "Z5_long_freeze": [{"frozen_min": 10, "gap_at_first_check": x["catchup_curve"][0]["network"] - x["catchup_curve"][0]["target"], "gap_at_last_check": x["catchup_curve"][-1]["network"] - x["catchup_curve"][-1]["target"],
+                            "watched_s": x["catchup_curve"][-1]["t"], "hash_mismatches_up_to_own_height": len(x["hash_mismatches"]), "checked_up_to": x["heights_checked_up_to"]} for x in Z5],
     }
     return summary, bad
 

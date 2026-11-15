@@ -38,3 +38,26 @@ Kept in `docs_failures/` and excluded from the numbers above.
 2. A restart script failed because `cargo` was not on PATH inside tmux, which left a validator down for much longer than planned.
 3. The default local setup would not start: genesis used chain ID 487 while `.env.example` selects `devnet` (503). We set `RAYLS_NETWORK="local"`.
 4. An early quorum formula in the mainnet script was wrong and was corrected to floor(2n/3)+1.
+
+## Week 2: frozen validators
+
+What the data supports:
+
+- Frozen behaves like crashed for the chain: one frozen (Z1, Z2) kept payments settling, two frozen (Z3) stopped the chain until resume, as with a crash.
+- A payment sent straight to a frozen validator was lost in 5 of 5 trials on `main` and in the recorded run on `mainnet-v1.4.2`. The client got a timeout, not an error. After resume there was no receipt on any node within 120 s (90 s in the video run) and the account nonce did not move.
+- On `main`, a validator frozen for 10 minutes did not catch up. Its blocks matched the network up to its own height (0 mismatches in sampled blocks). This matches the open issue raylsnetwork/axyl#369 about slow catch-up.
+- On `mainnet-v1.4.2`, a validator frozen for 10 minutes caught up within 30 s. That build produced blocks more slowly on this machine, so its backlog was 146 blocks, not about 750. Larger backlogs on the mainnet release were not tested.
+
+What it does not show:
+
+- One laptop. The catch-up result may depend on this machine; a validator syncing on dedicated hardware may behave differently.
+- Single runs for Z5 and Z5m. Z4 on `mainnet-v1.4.2` is one recorded run.
+- I did not test resending a lost payment. Resending the same signed bytes should be safe because the nonce is unchanged, but that is analysis, not a result here.
+- Rayls mainnet moved from 1.4.2 to 1.4.3 during testing. The 1.4.3 diff is a reth dependency backport and a version bump.
+- A restart-related issue found during Z5 was reported privately to the Rayls maintainers. Its details are not in this repo.
+
+Mistakes and failed runs:
+
+1. The first Z5 run stopped because the harness used a 3 s RPC timeout and the resumed validator answered slowly. Its catch-up was recorded afterwards by a separate monitor, starting about 11 minutes after the resume.
+2. I built `mainnet-v1.4.2` without the `target-cpu=native` flag that `local-testnet.sh` uses, so it compiled a second time.
+3. The first take of the week 2 video printed a fixed version string instead of running the command. It was re-recorded with the real `git log` and `cast client` output.

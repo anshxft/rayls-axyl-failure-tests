@@ -1,0 +1,36 @@
+{
+ "label": "Z5m_mainnet_long_freeze_run1",
+ "target": 2,
+ "frozen_min": 10,
+ "heights_before": [
+  120,
+  120,
+  121,
+  120
+ ],
+ "heights_at_thaw": [
+  263,
+  263,
+  null,
+  265
+ ],
+ "catchup_curve": [
+  {
+   "t": 0.1,
+   "target": 121,
+   "network": 267,
+   "rpc_s": 0.04
+  },
+  {
+   "t": 30.2,
+   "target": 320,
+   "network": 320,
+   "rpc_s": 0.0
+  }
+ ],
+ "caught_up_after_s": 30.2,
+ "hash_mismatches": [],
+ "heights_checked_up_to": 320,
+ "mismatch_log_lines": "0",
+ "total_s": 8935.0
+}

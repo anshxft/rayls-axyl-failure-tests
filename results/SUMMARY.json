@@ -125,5 +125,103 @@
    120,
    600
   ]
- }
+ },
+ "Z1_one_frozen": {
+  "runs": 3,
+  "longest_stall_s": 1.31,
+  "before": {
+   "payments": 30,
+   "settled": 30,
+   "rejected_at_submit": 0,
+   "median_of_run_medians_s": 0.996,
+   "max_s": 2.94
+  },
+  "during": {
+   "payments": 60,
+   "settled": 60,
+   "rejected_at_submit": 0,
+   "median_of_run_medians_s": 0.929,
+   "max_s": 2.293
+  },
+  "after": {
+   "payments": 30,
+   "settled": 30,
+   "rejected_at_submit": 0,
+   "median_of_run_medians_s": 1.113,
+   "max_s": 1.434
+  }
+ },
+ "Z2_author_frozen": {
+  "runs": 3,
+  "longest_stall_s": 2.29,
+  "before": {
+   "payments": 30,
+   "settled": 30,
+   "rejected_at_submit": 0,
+   "median_of_run_medians_s": 0.951,
+   "max_s": 1.989
+  },
+  "during": {
+   "payments": 60,
+   "settled": 60,
+   "rejected_at_submit": 0,
+   "median_of_run_medians_s": 1.007,
+   "max_s": 2.795
+  },
+  "after": {
+   "payments": 30,
+   "settled": 30,
+   "rejected_at_submit": 0,
+   "median_of_run_medians_s": 1.201,
+   "max_s": 2.431
+  }
+ },
+ "Z3_two_frozen": {
+  "runs": 3,
+  "stalls_s": [
+   76.91,
+   66.42,
+   67.6
+  ],
+  "before": {
+   "payments": 30,
+   "settled": 30,
+   "rejected_at_submit": 0,
+   "median_of_run_medians_s": 1.084,
+   "max_s": 2.69
+  },
+  "during": {
+   "payments": 45,
+   "settled": 45,
+   "rejected_at_submit": 0,
+   "median_of_run_medians_s": 38.546,
+   "max_s": 76.493
+  },
+  "after": {
+   "payments": 45,
+   "settled": 45,
+   "rejected_at_submit": 0,
+   "median_of_run_medians_s": 1.27,
+   "max_s": 14.089
+  }
+ },
+ "Z4_send_to_frozen": {
+  "trials": 5,
+  "settled": 0,
+  "client_error": [
+   "TimeoutError: timed out"
+  ],
+  "client_wait_s": 5.024,
+  "nonce_unchanged": 5
+ },
+ "Z5_long_freeze": [
+  {
+   "frozen_min": 10,
+   "gap_at_first_check": 748,
+   "gap_at_last_check": 3184,
+   "watched_s": 1575.3,
+   "hash_mismatches_up_to_own_height": 0,
+   "checked_up_to": 2016
+  }
+ ]
 }

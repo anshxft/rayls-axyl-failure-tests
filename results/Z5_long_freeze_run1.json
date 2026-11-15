@@ -1,0 +1,309 @@
+{
+ "label": "Z5_long_freeze_run1",
+ "note": "10 min SIGSTOP of validator index 2; run1 script stopped on a 3 s RPC timeout after thaw, so catch-up was recorded by this monitor, started about 11 min after thaw",
+ "catchup_curve": [
+  {
+   "t": 2.8,
+   "target": 1678,
+   "network": 2426,
+   "rpc_s": 2.77
+  },
+  {
+   "t": 35.4,
+   "target": 1698,
+   "network": 2480,
+   "rpc_s": 2.55
+  },
+  {
+   "t": 68.0,
+   "target": 1721,
+   "network": 2537,
+   "rpc_s": 2.63
+  },
+  {
+   "t": 99.5,
+   "target": 1741,
+   "network": 2595,
+   "rpc_s": 1.48
+  },
+  {
+   "t": 136.7,
+   "target": 1753,
+   "network": 2663,
+   "rpc_s": 7.13
+  },
+  {
+   "t": 167.2,
+   "target": 1759,
+   "network": 2717,
+   "rpc_s": 0.42
+  },
+  {
+   "t": 199.0,
+   "target": 1774,
+   "network": 2772,
+   "rpc_s": 1.82
+  },
+  {
+   "t": 234.7,
+   "target": 1781,
+   "network": 2834,
+   "rpc_s": 5.68
+  },
+  {
+   "t": 266.4,
+   "target": 1790,
+   "network": 2887,
+   "rpc_s": 1.67
+  },
+  {
+   "t": 297.5,
+   "target": 1797,
+   "network": 2941,
+   "rpc_s": 1.11
+  },
+  {
+   "t": 332.6,
+   "target": 1807,
+   "network": 3006,
+   "rpc_s": 5.01
+  },
+  {
+   "t": 365.1,
+   "target": 1812,
+   "network": 3065,
+   "rpc_s": 2.44
+  },
+  {
+   "t": 397.7,
+   "target": 1815,
+   "network": 3123,
+   "rpc_s": 2.58
+  },
+  {
+   "t": 428.3,
+   "target": 1821,
+   "network": 3177,
+   "rpc_s": 0.52
+  },
+  {
+   "t": 459.8,
+   "target": 1829,
+   "network": 3232,
+   "rpc_s": 1.46
+  },
+  {
+   "t": 491.9,
+   "target": 1833,
+   "network": 3285,
+   "rpc_s": 2.15
+  },
+  {
+   "t": 524.2,
+   "target": 1837,
+   "network": 3339,
+   "rpc_s": 2.19
+  },
+  {
+   "t": 555.5,
+   "target": 1840,
+   "network": 3398,
+   "rpc_s": 1.35
+  },
+  {
+   "t": 591.1,
+   "target": 1841,
+   "network": 3464,
+   "rpc_s": 5.49
+  },
+  {
+   "t": 624.7,
+   "target": 1842,
+   "network": 3525,
+   "rpc_s": 3.56
+  },
+  {
+   "t": 655.8,
+   "target": 1842,
+   "network": 3580,
+   "rpc_s": 1.07
+  },
+  {
+   "t": 686.3,
+   "target": 1844,
+   "network": 3633,
+   "rpc_s": 0.5
+  },
+  {
+   "t": 719.5,
+   "target": 1849,
+   "network": 3690,
+   "rpc_s": 3.13
+  },
+  {
+   "t": 750.1,
+   "target": 1859,
+   "network": 3742,
+   "rpc_s": 0.59
+  },
+  {
+   "t": 782.0,
+   "target": 1871,
+   "network": 3799,
+   "rpc_s": 1.86
+  },
+  {
+   "t": 815.2,
+   "target": 1881,
+   "network": 3860,
+   "rpc_s": 3.08
+  },
+  {
+   "t": 846.3,
+   "target": 1888,
+   "network": 3917,
+   "rpc_s": 1.09
+  },
+  {
+   "t": 877.2,
+   "target": 1896,
+   "network": 3971,
+   "rpc_s": 0.93
+  },
+  {
+   "t": 908.6,
+   "target": 1904,
+   "network": 4026,
+   "rpc_s": 1.34
+  },
+  {
+   "t": 940.1,
+   "target": 1911,
+   "network": 4080,
+   "rpc_s": 1.48
+  },
+  {
+   "t": 971.0,
+   "target": 1918,
+   "network": 4132,
+   "rpc_s": 0.89
+  },
+  {
+   "t": 1001.9,
+   "target": 1927,
+   "network": 4185,
+   "rpc_s": 0.89
+  },
+  {
+   "t": 1034.0,
+   "target": 1933,
+   "network": 4245,
+   "rpc_s": 2.02
+  },
+  {
+   "t": 1065.9,
+   "target": 1939,
+   "network": 4303,
+   "rpc_s": 1.85
+  },
+  {
+   "t": 1097.7,
+   "target": 1947,
+   "network": 4360,
+   "rpc_s": 1.77
+  },
+  {
+   "t": 1129.7,
+   "target": 1954,
+   "network": 4416,
+   "rpc_s": 1.97
+  },
+  {
+   "t": 1162.5,
+   "target": 1961,
+   "network": 4473,
+   "rpc_s": 2.78
+  },
+  {
+   "t": 1195.0,
+   "target": 1965,
+   "network": 4527,
+   "rpc_s": 2.41
+  },
+  {
+   "t": 1226.5,
+   "target": 1972,
+   "network": 4580,
+   "rpc_s": 1.49
+  },
+  {
+   "t": 1259.6,
+   "target": 1981,
+   "network": 4640,
+   "rpc_s": 3.1
+  },
+  {
+   "t": 1292.0,
+   "target": 1985,
+   "network": 4700,
+   "rpc_s": 2.34
+  },
+  {
+   "t": 1323.3,
+   "target": 1987,
+   "network": 4757,
+   "rpc_s": 1.27
+  },
+  {
+   "t": 1354.4,
+   "target": 1987,
+   "network": 4812,
+   "rpc_s": 1.05
+  },
+  {
+   "t": 1385.9,
+   "target": 1992,
+   "network": 4866,
+   "rpc_s": 1.48
+  },
+  {
+   "t": 1416.6,
+   "target": 1996,
+   "network": 4919,
+   "rpc_s": 0.67
+  },
+  {
+   "t": 1447.5,
+   "target": 2000,
+   "network": 4971,
+   "rpc_s": 0.91
+  },
+  {
+   "t": 1480.3,
+   "target": 2004,
+   "network": 5028,
+   "rpc_s": 2.73
+  },
+  {
+   "t": 1511.5,
+   "target": 2008,
+   "network": 5085,
+   "rpc_s": 1.15
+  },
+  {
+   "t": 1544.0,
+   "target": 2011,
+   "network": 5145,
+   "rpc_s": 2.54
+  },
+  {
+   "t": 1575.3,
+   "target": 2016,
+   "network": 5200,
+   "rpc_s": 1.23
+  }
+ ],
+ "hash_mismatches": [],
+ "heights_checked_up_to": 2016,
+ "mismatch_log_lines": "0"
+}
