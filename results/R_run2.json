@@ -1,0 +1,317 @@
+{
+ "run": 2,
+ "validator_under_test": 3,
+ "addresses": {
+  "0": "0x9965507d1a55bcc2695c58ba16fb37d819b0a4dc",
+  "1": "0x976ea74026e726554db657fa54763abd0c3a0aa9",
+  "2": "0x14dc79964da2c08b23698b3d3cc7ca32193d9955",
+  "3": "0x23618e81e3f5cdf7f54c3d65f7fbc0abf5b21e8f"
+ },
+ "floor_bps": 5000,
+ "epoch_secs": 120,
+ "mismatches_test_validator": "0",
+ "log": [
+  {
+   "t": 1795333545.6,
+   "verb": "kill",
+   "out": "killed validator index 3"
+  },
+  {
+   "t": 1795333665.6,
+   "verb": "start",
+   "out": "restart requested for validator index 3"
+  },
+  {
+   "t": 1795333905.7,
+   "verb": "kill",
+   "out": "killed validator index 3"
+  },
+  {
+   "t": 1795333962.6,
+   "verb": "start",
+   "out": "restart requested for validator index 3"
+  },
+  {
+   "t": 1795334145.5,
+   "verb": "freeze",
+   "out": "froze validator index 3"
+  },
+  {
+   "t": 1795334202.5,
+   "verb": "thaw",
+   "out": "thawed validator index 3"
+  },
+  {
+   "t": 1795334385.5,
+   "verb": "freeze",
+   "out": "froze validator index 3"
+  },
+  {
+   "t": 1795334505.4,
+   "verb": "thaw",
+   "out": "thawed validator index 3"
+  },
+  {
+   "t": 1795334623.2,
+   "verb": "floor",
+   "out": "floor 5000"
+  },
+  {
+   "t": 1795334625.3,
+   "verb": "kill",
+   "out": "killed validator index 3"
+  },
+  {
+   "t": 1795334700.2,
+   "verb": "start",
+   "out": "restart requested for validator index 3"
+  },
+  {
+   "t": 1795334864.4,
+   "verb": "unfloor",
+   "out": "floor 0"
+  }
+ ],
+ "epochs": [
+  {
+   "epoch": 1,
+   "label": "control",
+   "start_block": 221,
+   "end_block": 445,
+   "t_start": 1795333422.1,
+   "reward_wei": {
+    "0": 3464978108726657600,
+    "1": 3379361670370493216,
+    "2": 3328157650336661248,
+    "3": 3526132707552489302
+   },
+   "accumulator_rls_start": 1999986301369863013698631,
+   "distributor_rls_start": 13698630136986301369,
+   "total_pending_start": 0,
+   "accumulator_rls_end": 1999972602739726027397262,
+   "distributor_rls_end": 27397260273972602738,
+   "total_pending_end": 0,
+   "weights_at_close": "([0x14dC79964da2C08b23698B3D3cc7Ca32193d9955, 0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f, 0x976EA74026E726554dB657fA54763abd0C3a0aa9, 0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc], [2429555084745762711864 [2.429e21], 2574076876513317191282 [2.574e21], 2466934019370460048425 [2.466e21], 2529434019370460048425 [2.529e21]], 9999999999999999999996 [9.999e21])"
+  },
+  {
+   "epoch": 2,
+   "label": "crash_full",
+   "start_block": 445,
+   "end_block": 641,
+   "t_start": 1795333542.4,
+   "reward_wei": {
+    "0": 4437342153020948337,
+    "1": 4425756836284548646,
+    "2": 4386215131513483033,
+    "3": 449316016167321351
+   },
+   "accumulator_rls_start": 1999972602739726027397262,
+   "distributor_rls_start": 27397260273972602738,
+   "total_pending_start": 0,
+   "accumulator_rls_end": 1999958904109589041095893,
+   "distributor_rls_end": 41095890410958904107,
+   "total_pending_end": 0,
+   "weights_at_close": "([0x14dC79964da2C08b23698B3D3cc7Ca32193d9955, 0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f, 0x976EA74026E726554dB657fA54763abd0C3a0aa9, 0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc], [3201937046004842615011 [3.201e21], 328000691802144586647 [3.28e20], 3230802490487720511933 [3.23e21], 3239259771705292286405 [3.239e21]], 9999999999999999999996 [9.999e21])"
+  },
+  {
+   "epoch": 3,
+   "label": "after_crash",
+   "start_block": 641,
+   "end_block": 860,
+   "t_start": 1795333662.2,
+   "reward_wei": {
+    "0": 3463504561883407738,
+    "1": 3527514079497892432,
+    "2": 3528453578018305881,
+    "3": 3179157917586695316
+   },
+   "accumulator_rls_start": 1999958904109589041095893,
+   "distributor_rls_start": 41095890410958904107,
+   "total_pending_start": 0,
+   "accumulator_rls_end": 1999945205479452054794524,
+   "distributor_rls_end": 54794520547945205476,
+   "total_pending_end": 0,
+   "weights_at_close": "([0x14dC79964da2C08b23698B3D3cc7Ca32193d9955, 0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f, 0x976EA74026E726554dB657fA54763abd0C3a0aa9, 0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc], [2575771111953363293445 [2.575e21], 2320785279838287580990 [2.32e21], 2575085278033461475985 [2.575e21], 2528358330174887649574 [2.528e21]], 9999999999999999999994 [9.999e21])"
+  },
+  {
+   "epoch": 4,
+   "label": "control_2",
+   "start_block": 860,
+   "end_block": 1086,
+   "t_start": 1795333781.9,
+   "reward_wei": {
+    "0": 3345435886836831610,
+    "1": 3399261815830937969,
+    "2": 3457207622093976922,
+    "3": 3496724812224554865
+   },
+   "accumulator_rls_start": 1999945205479452054794524,
+   "distributor_rls_start": 54794520547945205476,
+   "total_pending_start": 0,
+   "accumulator_rls_end": 1999931506849315068493155,
+   "distributor_rls_end": 68493150684931506845,
+   "total_pending_end": 0,
+   "weights_at_close": "([0x14dC79964da2C08b23698B3D3cc7Ca32193d9955, 0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f, 0x976EA74026E726554dB657fA54763abd0C3a0aa9, 0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc], [2523761564128603153700 [2.523e21], 2552609112923925052170 [2.552e21], 2481461125556584718052 [2.481e21], 2442168197390887076074 [2.442e21]], 9999999999999999999996 [9.999e21])"
+  },
+  {
+   "epoch": 5,
+   "label": "crash_half",
+   "start_block": 1086,
+   "end_block": 1305,
+   "t_start": 1795333902.4,
+   "reward_wei": {
+    "0": 3874484678465118454,
+    "1": 3917692053364787460,
+    "2": 3917692053364787460,
+    "3": 1988761351791607992
+   },
+   "accumulator_rls_start": 1999931506849315068493155,
+   "distributor_rls_start": 68493150684931506845,
+   "total_pending_start": 0,
+   "accumulator_rls_end": 1999917808219178082191786,
+   "distributor_rls_end": 82191780821917808214,
+   "total_pending_end": 0,
+   "weights_at_close": "([0x14dC79964da2C08b23698B3D3cc7Ca32193d9955, 0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f, 0x976EA74026E726554dB657fA54763abd0C3a0aa9, 0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc], [2859915198956294846705 [2.859e21], 1451795786807873834464 [1.451e21], 2859915198956294846705 [2.859e21], 2828373815279536472122 [2.828e21]], 9999999999999999999996 [9.999e21])"
+  },
+  {
+   "epoch": 6,
+   "label": "after_half",
+   "start_block": 1305,
+   "end_block": 1527,
+   "t_start": 1795334022.1,
+   "reward_wei": {
+    "0": 3300835618693911193,
+    "1": 3509216681182774390,
+    "2": 3502498349417051802,
+    "3": 3386079487692563982
+   },
+   "accumulator_rls_start": 1999917808219178082191786,
+   "distributor_rls_start": 82191780821917808214,
+   "total_pending_start": 0,
+   "accumulator_rls_end": 1999904109589041095890417,
+   "distributor_rls_end": 95890410958904109583,
+   "total_pending_end": 0,
+   "weights_at_close": "([0x14dC79964da2C08b23698B3D3cc7Ca32193d9955, 0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f, 0x976EA74026E726554dB657fA54763abd0C3a0aa9, 0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc], [2556823795074447815961 [2.556e21], 2471838026015571707477 [2.471e21], 2561728177263425305199 [2.561e21], 2409610001646555171358 [2.409e21]], 9999999999999999999995 [9.999e21])"
+  },
+  {
+   "epoch": 7,
+   "label": "freeze_half",
+   "start_block": 1527,
+   "end_block": 1692,
+   "t_start": 1795334142.3,
+   "reward_wei": {
+    "0": 3777426377702321330,
+    "1": 3723432213133602706,
+    "2": 3662270681586735592,
+    "3": 2535500864563641739
+   },
+   "accumulator_rls_start": 1999904109589041095890417,
+   "distributor_rls_start": 95890410958904109583,
+   "total_pending_start": 0,
+   "accumulator_rls_end": 1999890410958904109589048,
+   "distributor_rls_end": 109589041095890410952,
+   "total_pending_end": 0,
+   "weights_at_close": "([0x14dC79964da2C08b23698B3D3cc7Ca32193d9955, 0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f, 0x976EA74026E726554dB657fA54763abd0C3a0aa9, 0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc], [2673457597558316982776 [2.673e21], 1850915631131458469587 [1.85e21], 2718105515587529976018 [2.718e21], 2757521255722694571614 [2.757e21]], 9999999999999999999995 [9.999e21])"
+  },
+  {
+   "epoch": 8,
+   "label": "after_freeze",
+   "start_block": 1692,
+   "end_block": 1875,
+   "t_start": 1795334262.0,
+   "reward_wei": {
+    "0": 3419043341567482595,
+    "1": 3435885919604760835,
+    "2": 3419043341567482595,
+    "3": 0
+   },
+   "accumulator_rls_start": 1999890410958904109589048,
+   "distributor_rls_start": 109589041095890410952,
+   "total_pending_start": 0,
+   "accumulator_rls_end": 1999880136986301369863021,
+   "distributor_rls_end": 119863013698630136979,
+   "total_pending_end": 0,
+   "weights_at_close": "([0x14dC79964da2C08b23698B3D3cc7Ca32193d9955, 0x976EA74026E726554dB657fA54763abd0C3a0aa9, 0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc], [3327868852459016393441 [3.327e21], 3344262295081967213113 [3.344e21], 3327868852459016393441 [3.327e21]], 9999999999999999999995 [9.999e21])"
+  },
+  {
+   "epoch": 9,
+   "label": "freeze_full",
+   "start_block": 1875,
+   "end_block": 2063,
+   "t_start": 1795334382.3,
+   "reward_wei": {
+    "0": 3421014281550568347,
+    "1": 3431944039638589332,
+    "2": 3421014281550568347,
+    "3": 0
+   },
+   "accumulator_rls_start": 1999880136986301369863021,
+   "distributor_rls_start": 119863013698630136979,
+   "total_pending_start": 0,
+   "accumulator_rls_end": 1999869863013698630136994,
+   "distributor_rls_end": 130136986301369863006,
+   "total_pending_end": 0,
+   "weights_at_close": "([0x14dC79964da2C08b23698B3D3cc7Ca32193d9955, 0x976EA74026E726554dB657fA54763abd0C3a0aa9, 0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc], [3329787234042553191488 [3.329e21], 3340425531914893617020 [3.34e21], 3329787234042553191488 [3.329e21]], 9999999999999999999996 [9.999e21])"
+  },
+  {
+   "epoch": 10,
+   "label": "after_freeze_full",
+   "start_block": 2063,
+   "end_block": 2268,
+   "t_start": 1795334502.2,
+   "reward_wei": {
+    "0": 3373407082148531495,
+    "1": 3542716314358919032,
+    "2": 3600603874664401859,
+    "3": 3181902865814448981
+   },
+   "accumulator_rls_start": 1999869863013698630136994,
+   "distributor_rls_start": 130136986301369863006,
+   "total_pending_start": 0,
+   "accumulator_rls_end": 1999856164383561643835625,
+   "distributor_rls_end": 143835616438356164375,
+   "total_pending_end": 0,
+   "weights_at_close": "([0x14dC79964da2C08b23698B3D3cc7Ca32193d9955, 0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f, 0x976EA74026E726554dB657fA54763abd0C3a0aa9, 0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc], [2628440828505013357388 [2.628e21], 2322789092044547756998 [2.322e21], 2586182909482010894077 [2.586e21], 2462587169968427991534 [2.462e21]], 9999999999999999999997 [9.999e21])"
+  },
+  {
+   "epoch": 11,
+   "label": "floor_crash_75s",
+   "start_block": 2268,
+   "end_block": 2476,
+   "t_start": 1795334622.0,
+   "reward_wei": {
+    "0": 3436193916700726462,
+    "1": 3459091000657950258,
+    "2": 3378687685381049305,
+    "3": 0
+   },
+   "accumulator_rls_start": 1999856164383561643835625,
+   "distributor_rls_start": 143835616438356164375,
+   "total_pending_start": 0,
+   "accumulator_rls_end": 1999845890410958904109598,
+   "distributor_rls_end": 154109589041095890402,
+   "total_pending_end": 0,
+   "weights_at_close": "([0x14dC79964da2C08b23698B3D3cc7Ca32193d9955, 0x976EA74026E726554dB657fA54763abd0C3a0aa9, 0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc], [3285427241962774957698 [3.285e21], 3363611219575686580761 [3.363e21], 3341346153846153846152 [3.341e21]], 9990384615384615384611 [9.99e21])"
+  },
+  {
+   "epoch": 12,
+   "label": "floor_control",
+   "start_block": 2476,
+   "end_block": 2707,
+   "t_start": 1795334742.7,
+   "reward_wei": {
+    "0": 3463831298618994226,
+    "1": 3532249531128290938,
+    "2": 3455621954866336477,
+    "3": 3246927352372679725
+   },
+   "accumulator_rls_start": 1999845890410958904109598,
+   "distributor_rls_start": 154109589041095890402,
+   "total_pending_start": 0,
+   "accumulator_rls_end": 1999832191780821917808229,
+   "distributor_rls_end": 167808219178082191771,
+   "total_pending_end": 0,
+   "weights_at_close": "([0x14dC79964da2C08b23698B3D3cc7Ca32193d9955, 0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f, 0x976EA74026E726554dB657fA54763abd0C3a0aa9, 0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc], [2522604027052425628937 [2.522e21], 2370256967232056200026 [2.37e21], 2578542157723652385573 [2.578e21], 2528596847991865785459 [2.528e21]], 9999999999999999999995 [9.999e21])"
+  }
+ ]
+}

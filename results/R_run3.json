@@ -1,0 +1,317 @@
+{
+ "run": 3,
+ "validator_under_test": 3,
+ "addresses": {
+  "0": "0x9965507d1a55bcc2695c58ba16fb37d819b0a4dc",
+  "1": "0x976ea74026e726554db657fa54763abd0c3a0aa9",
+  "2": "0x14dc79964da2c08b23698b3d3cc7ca32193d9955",
+  "3": "0x23618e81e3f5cdf7f54c3d65f7fbc0abf5b21e8f"
+ },
+ "floor_bps": 5000,
+ "epoch_secs": 120,
+ "mismatches_test_validator": "0",
+ "log": [
+  {
+   "t": 1795335129.6,
+   "verb": "kill",
+   "out": "killed validator index 3"
+  },
+  {
+   "t": 1795335249.0,
+   "verb": "start",
+   "out": "restart requested for validator index 3"
+  },
+  {
+   "t": 1795335489.8,
+   "verb": "kill",
+   "out": "killed validator index 3"
+  },
+  {
+   "t": 1795335546.7,
+   "verb": "start",
+   "out": "restart requested for validator index 3"
+  },
+  {
+   "t": 1795335729.1,
+   "verb": "freeze",
+   "out": "froze validator index 3"
+  },
+  {
+   "t": 1795335786.1,
+   "verb": "thaw",
+   "out": "thawed validator index 3"
+  },
+  {
+   "t": 1795335969.5,
+   "verb": "freeze",
+   "out": "froze validator index 3"
+  },
+  {
+   "t": 1795336090.7,
+   "verb": "thaw",
+   "out": "thawed validator index 3"
+  },
+  {
+   "t": 1795336208.9,
+   "verb": "floor",
+   "out": "floor 5000"
+  },
+  {
+   "t": 1795336210.7,
+   "verb": "kill",
+   "out": "killed validator index 3"
+  },
+  {
+   "t": 1795336285.6,
+   "verb": "start",
+   "out": "restart requested for validator index 3"
+  },
+  {
+   "t": 1795336449.3,
+   "verb": "unfloor",
+   "out": "floor 0"
+  }
+ ],
+ "epochs": [
+  {
+   "epoch": 1,
+   "label": "control",
+   "start_block": 226,
+   "end_block": 450,
+   "t_start": 1795335006.5,
+   "reward_wei": {
+    "0": 3493746550253399568,
+    "1": 3409949069195644537,
+    "2": 3391759496211551005,
+    "3": 3403175021325706256
+   },
+   "accumulator_rls_start": 1999986301369863013698631,
+   "distributor_rls_start": 13698630136986301369,
+   "total_pending_start": 0,
+   "accumulator_rls_end": 1999972602739726027397262,
+   "distributor_rls_end": 27397260273972602738,
+   "total_pending_end": 0,
+   "weights_at_close": "([0x14dC79964da2C08b23698B3D3cc7Ca32193d9955, 0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f, 0x976EA74026E726554dB657fA54763abd0C3a0aa9, 0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc], [2475984432234432234431 [2.475e21], 2484317765567765567765 [2.484e21], 2489262820512820512820 [2.489e21], 2550434981684981684981 [2.55e21]], 9999999999999999999997 [9.999e21])"
+  },
+  {
+   "epoch": 2,
+   "label": "crash_full",
+   "start_block": 450,
+   "end_block": 569,
+   "t_start": 1795335126.4,
+   "reward_wei": {
+    "0": 4362977304479238178,
+    "1": 4362977304479238178,
+    "2": 4362977304479238178,
+    "3": 609698223548586832
+   },
+   "accumulator_rls_start": 1999972602739726027397262,
+   "distributor_rls_start": 27397260273972602738,
+   "total_pending_start": 0,
+   "accumulator_rls_end": 1999958904109589041095893,
+   "distributor_rls_end": 41095890410958904107,
+   "total_pending_end": 0,
+   "weights_at_close": "([0x14dC79964da2C08b23698B3D3cc7Ca32193d9955, 0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f, 0x976EA74026E726554dB657fA54763abd0C3a0aa9, 0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc], [3184973432269843870694 [3.184e21], 445079703190468387912 [4.45e20], 3184973432269843870694 [3.184e21], 3184973432269843870694 [3.184e21]], 9999999999999999999994 [9.999e21])"
+  },
+  {
+   "epoch": 3,
+   "label": "after_crash",
+   "start_block": 569,
+   "end_block": 793,
+   "t_start": 1795335245.8,
+   "reward_wei": {
+    "0": 3649035380911972013,
+    "1": 3534086382765010477,
+    "2": 3461566769998095006,
+    "3": 3053941603311223871
+   },
+   "accumulator_rls_start": 1999958904109589041095893,
+   "distributor_rls_start": 41095890410958904107,
+   "total_pending_start": 0,
+   "accumulator_rls_end": 1999945205479452054794524,
+   "distributor_rls_end": 54794520547945205476,
+   "total_pending_end": 0,
+   "weights_at_close": "([0x14dC79964da2C08b23698B3D3cc7Ca32193d9955, 0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f, 0x976EA74026E726554dB657fA54763abd0C3a0aa9, 0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc], [2526943742098609355246 [2.526e21], 2229377370417193426042 [2.229e21], 2579883059418457648545 [2.579e21], 2663795828065739570163 [2.663e21]], 9999999999999999999996 [9.999e21])"
+  },
+  {
+   "epoch": 4,
+   "label": "control_2",
+   "start_block": 793,
+   "end_block": 1017,
+   "t_start": 1795335366.5,
+   "reward_wei": {
+    "0": 3502322318658719369,
+    "1": 3567880671038675848,
+    "2": 3256241192492891750,
+    "3": 3372185954796014400
+   },
+   "accumulator_rls_start": 1999945205479452054794524,
+   "distributor_rls_start": 54794520547945205476,
+   "total_pending_start": 0,
+   "accumulator_rls_end": 1999931506849315068493155,
+   "distributor_rls_end": 68493150684931506845,
+   "total_pending_end": 0,
+   "weights_at_close": "([0x14dC79964da2C08b23698B3D3cc7Ca32193d9955, 0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f, 0x976EA74026E726554dB657fA54763abd0C3a0aa9, 0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc], [2377056070519810977825 [2.377e21], 2461695747001090512540 [2.461e21], 2604552889858233369683 [2.604e21], 2556695292620865139949 [2.556e21]], 9999999999999999999997 [9.999e21])"
+  },
+  {
+   "epoch": 5,
+   "label": "crash_half",
+   "start_block": 1017,
+   "end_block": 1186,
+   "t_start": 1795335486.5,
+   "reward_wei": {
+    "0": 3631758125962551673,
+    "1": 3723699903889577229,
+    "2": 3795840618812167810,
+    "3": 2547331488322004654
+   },
+   "accumulator_rls_start": 1999931506849315068493155,
+   "distributor_rls_start": 68493150684931506845,
+   "total_pending_start": 0,
+   "accumulator_rls_end": 1999917808219178082191786,
+   "distributor_rls_end": 82191780821917808214,
+   "total_pending_end": 0,
+   "weights_at_close": "([0x14dC79964da2C08b23698B3D3cc7Ca32193d9955, 0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f, 0x976EA74026E726554dB657fA54763abd0C3a0aa9, 0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc], [2770963651732882502112 [2.77e21], 1859551986475063398140 [1.859e21], 2718300929839391377852 [2.718e21], 2651183431952662721893 [2.651e21]], 9999999999999999999997 [9.999e21])"
+  },
+  {
+   "epoch": 6,
+   "label": "after_half",
+   "start_block": 1186,
+   "end_block": 1406,
+   "t_start": 1795335605.9,
+   "reward_wei": {
+    "0": 3461739813279818514,
+    "1": 3595315338182452744,
+    "2": 3478714375233003624,
+    "3": 3162860610291026484
+   },
+   "accumulator_rls_start": 1999917808219178082191786,
+   "distributor_rls_start": 82191780821917808214,
+   "total_pending_start": 0,
+   "accumulator_rls_end": 1999904109589041095890417,
+   "distributor_rls_end": 95890410958904109583,
+   "total_pending_end": 0,
+   "weights_at_close": "([0x14dC79964da2C08b23698B3D3cc7Ca32193d9955, 0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f, 0x976EA74026E726554dB657fA54763abd0C3a0aa9, 0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc], [2539461493920092646206 [2.539e21], 2308888245512449334104 [2.308e21], 2624580196873190503763 [2.624e21], 2527070063694267515923 [2.527e21]], 9999999999999999999996 [9.999e21])"
+  },
+  {
+   "epoch": 7,
+   "label": "freeze_half",
+   "start_block": 1406,
+   "end_block": 1572,
+   "t_start": 1795335725.9,
+   "reward_wei": {
+    "0": 3777631468022479194,
+    "1": 3801913082506432549,
+    "2": 3667147153707962825,
+    "3": 2451938432749426799
+   },
+   "accumulator_rls_start": 1999904109589041095890417,
+   "distributor_rls_start": 95890410958904109583,
+   "total_pending_start": 0,
+   "accumulator_rls_end": 1999890410958904109589048,
+   "distributor_rls_end": 109589041095890410952,
+   "total_pending_end": 0,
+   "weights_at_close": "([0x14dC79964da2C08b23698B3D3cc7Ca32193d9955, 0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f, 0x976EA74026E726554dB657fA54763abd0C3a0aa9, 0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc], [2677017422206812862961 [2.677e21], 1789915055907081563664 [1.789e21], 2775396550229695761462 [2.775e21], 2757670971656409811908 [2.757e21]], 9999999999999999999995 [9.999e21])"
+  },
+  {
+   "epoch": 8,
+   "label": "after_freeze",
+   "start_block": 1572,
+   "end_block": 1797,
+   "t_start": 1795335846.5,
+   "reward_wei": {
+    "0": 3300535428690633474,
+    "1": 3371864110825240092,
+    "2": 3443192792959846711,
+    "3": 3583037804510581090
+   },
+   "accumulator_rls_start": 1999890410958904109589048,
+   "distributor_rls_start": 109589041095890410952,
+   "total_pending_start": 0,
+   "accumulator_rls_end": 1999876712328767123287679,
+   "distributor_rls_end": 123287671232876712321,
+   "total_pending_end": 0,
+   "weights_at_close": "([0x14dC79964da2C08b23698B3D3cc7Ca32193d9955, 0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f, 0x976EA74026E726554dB657fA54763abd0C3a0aa9, 0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc], [2513530738860688099266 [2.513e21], 2615617597292724196277 [2.615e21], 2461460800902425267907 [2.461e21], 2409390862944162436548 [2.409e21]], 9999999999999999999998 [9.999e21])"
+  },
+  {
+   "epoch": 9,
+   "label": "freeze_full",
+   "start_block": 1797,
+   "end_block": 1916,
+   "t_start": 1795335966.2,
+   "reward_wei": {
+    "0": 4362977304479238178,
+    "1": 4393503499770572555,
+    "2": 4393503499770572555,
+    "3": 548645832965918080
+   },
+   "accumulator_rls_start": 1999876712328767123287679,
+   "distributor_rls_start": 123287671232876712321,
+   "total_pending_start": 0,
+   "accumulator_rls_end": 1999863013698630136986310,
+   "distributor_rls_end": 136986301369863013690,
+   "total_pending_end": 0,
+   "weights_at_close": "([0x14dC79964da2C08b23698B3D3cc7Ca32193d9955, 0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f, 0x976EA74026E726554dB657fA54763abd0C3a0aa9, 0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc], [3207257554832517965402 [3.207e21], 400511458065120198497 [4.005e20], 3207257554832517965402 [3.207e21], 3184973432269843870694 [3.184e21]], 9999999999999999999995 [9.999e21])"
+  },
+  {
+   "epoch": 10,
+   "label": "after_freeze_full",
+   "start_block": 1916,
+   "end_block": 2084,
+   "t_start": 1795336087.4,
+   "reward_wei": {
+    "0": 3825428389060735503,
+    "1": 3637186204574627022,
+    "2": 3764668336033780134,
+    "3": 2471347207317158708
+   },
+   "accumulator_rls_start": 1999863013698630136986310,
+   "distributor_rls_start": 136986301369863013690,
+   "total_pending_start": 0,
+   "accumulator_rls_end": 1999849315068493150684941,
+   "distributor_rls_end": 150684931506849315059,
+   "total_pending_end": 0,
+   "weights_at_close": "([0x14dC79964da2C08b23698B3D3cc7Ca32193d9955, 0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f, 0x976EA74026E726554dB657fA54763abd0C3a0aa9, 0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc], [2748207885304659498207 [2.748e21], 1804083461341525857654 [1.804e21], 2655145929339477726573 [2.655e21], 2792562724014336917562 [2.792e21]], 9999999999999999999996 [9.999e21])"
+  },
+  {
+   "epoch": 11,
+   "label": "floor_crash_75s",
+   "start_block": 2084,
+   "end_block": 2236,
+   "t_start": 1795336207.4,
+   "reward_wei": {
+    "0": 3435750780803005438,
+    "1": 3382826301600774864,
+    "2": 3455395520335945724,
+    "3": 0
+   },
+   "accumulator_rls_start": 1999849315068493150684941,
+   "distributor_rls_start": 150684931506849315059,
+   "total_pending_start": 0,
+   "accumulator_rls_end": 1999839041095890410958914,
+   "distributor_rls_end": 160958904109589041086,
+   "total_pending_end": 0,
+   "weights_at_close": "([0x14dC79964da2C08b23698B3D3cc7Ca32193d9955, 0x976EA74026E726554dB657fA54763abd0C3a0aa9, 0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc], [3334486987611208115073 [3.334e21], 3264457054959674066682 [3.264e21], 3315529641639644134031 [3.315e21]], 9914473684210526315786 [9.914e21])"
+  },
+  {
+   "epoch": 12,
+   "label": "floor_control",
+   "start_block": 2236,
+   "end_block": 2454,
+   "t_start": 1795336327.4,
+   "reward_wei": {
+    "0": 3442946627597018183,
+    "1": 3431503542064914705,
+    "2": 3355701368540113636,
+    "3": 3468478598784254843
+   },
+   "accumulator_rls_start": 1999839041095890410958914,
+   "distributor_rls_start": 160958904109589041086,
+   "total_pending_start": 0,
+   "accumulator_rls_end": 1999825342465753424657545,
+   "distributor_rls_end": 174657534246575342455,
+   "total_pending_end": 0,
+   "weights_at_close": "([0x14dC79964da2C08b23698B3D3cc7Ca32193d9955, 0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f, 0x976EA74026E726554dB657fA54763abd0C3a0aa9, 0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc], [2449661999034282955093 [2.449e21], 2531989377112506035730 [2.531e21], 2504997585707387735393 [2.504e21], 2513351038145823273779 [2.513e21]], 9999999999999999999995 [9.999e21])"
+  }
+ ]
+}

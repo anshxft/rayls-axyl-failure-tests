@@ -32,6 +32,9 @@ Requires Linux or WSL2, Rust, and [Foundry](https://getfoundry.sh) `cast`. The e
 | `testnet.py G_testnet_run1 50 2` | G: real testnet payments (needs faucet tokens) |
 | `mainnet/verify_axyl.py` | Read-only mainnet measurements |
 | `zombie.py Z1..Z5` | Week 2: validators frozen with SIGSTOP instead of crashed (see below) |
+| `rewards_setup.py`, `rewards_test.py 3` | Week 3: staking rewards when a validator is down or frozen (see below) |
+| `check_rewards.py`, `tamper_rewards.py` | Week 3: recompute every reward to the wei; reject 11 kinds of altered data |
+| `rewards_show.py mainnet`, `mainnet_epoch_watch.py` | Week 3: read-only mainnet reward settings and a live epoch close |
 | `demo.py` | The live demos shown in the video. Writes nothing to `results/` |
 | `video/` | Scripts that recorded and assembled the video |
 
@@ -55,3 +58,22 @@ Scripts run from Windows and call into WSL. Paths may need adjusting elsewhere.
 | Z5m: same, `mainnet-v1.4.2` (commit `b19896a`) | caught up within 30 s from a 146 block backlog |
 
 Z1 to Z5 ran on the `main` branch build in `AXYL_COMMIT.txt`. Z5m and the week 2 video ran on `mainnet-v1.4.2`. Read the week 2 section of `CLAIMS_AND_LIMITS.md` before quoting any of these.
+
+## Week 3: staking rewards
+
+`rewards_setup.py` gives the local network mainnet's reward settings (18% target APY, a funded RLS accumulator; the local genesis ships with 0% and an empty one). `rewards_test.py` then stops validator 3 for part or all of a 120 s epoch and reads every validator's reward for every epoch back from the chain. The local network runs the HybridRewards fork from block 1.
+
+| Test (3 runs each, local) | Validator 3's reward vs. its peers |
+|---|---|
+| Down half an epoch (kill -9, 57 s) | 51 to 69% |
+| Frozen half an epoch (SIGSTOP, 57 s) | 65 to 68% |
+| Down a whole epoch | 10 to 14% |
+| Frozen a whole epoch | 0 to 13% |
+| Down 75 s with a 5000 bps participation floor | 0% in 3 of 3 |
+
+| Mainnet, read-only | Result |
+|---|---|
+| RewardDistributor reads performance weights? | No (implementation `0x3689..4beb`); same on testnet |
+| Live close of epoch 206 (block 15,000,827) | all 8 validators credited exactly 2,465.75 RLS, including one that led 3 rounds |
+
+The local network pays by weight because its genesis deploys a `RewardDistributor` artifact from July 2026; mainnet and testnet pay by stake. Read the week 3 section of `CLAIMS_AND_LIMITS.md` before quoting any of these.

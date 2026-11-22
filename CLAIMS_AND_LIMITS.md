@@ -61,3 +61,29 @@ Mistakes and failed runs:
 1. The first Z5 run stopped because the harness used a 3 s RPC timeout and the resumed validator answered slowly. Its catch-up was recorded afterwards by a separate monitor, starting about 11 minutes after the resume.
 2. I built `mainnet-v1.4.2` without the `target-cpu=native` flag that `local-testnet.sh` uses, so it compiled a second time.
 3. The first take of the week 2 video printed a fixed version string instead of running the command. It was re-recorded with the real `git log` and `cast client` output.
+
+## Week 3: staking rewards
+
+What the data supports:
+
+- Rayls mainnet and testnet pay validator rewards by stake only. Their RewardDistributor implementations (mainnet 0x368999d837b9f59a5c0ddb47270cc3173c364beb, testnet 0x69f9d3d5a6908b7cbee5ea5bf70c1c08c3ac2f5f) do not contain the selector of `getEpochPerformanceWeights()` (0x01b0d022). This matches raylsnetwork/axyl issue #178.
+- On mainnet, the registry still records pre-hybrid weights (stake x rounds led). In epoch 205, seven validators led 8,052 to 9,832 rounds and one (0xBA74..2930) led 5.
+- Live mainnet epoch close, epoch 206 (rewards are paid in the close block, 15,000,827): every one of the 8 validators was credited exactly 2,465.753424 RLS (5M RLS x 18% / 365), including 0xBA74..2930, which led 3 rounds that epoch while the others led 7,823 to 9,831. The delegation pool received 131,561.30 RLS and the accumulator released 151,287.32 RLS, the sum of the two. See `results/mainnet_epoch_close.json`.
+- The local test network (`mainnet-v1.4.2` and `main`) deploys RewardDistributor from `rayls-contracts/artifacts/RewardDistributor.json`, last changed 2026-07-03. That version calls `getEpochPerformanceWeights()` and pays `totalRewards * weight / totalWeight`. Measured payouts matched the weights to within 1,000 wei in all 36 epochs.
+- With HybridRewards active (local default from block 1), 18% target APY and a funded accumulator, validator 3's reward as a share of its peers' mean: half-epoch crash 51-69%, half-epoch freeze 65-68%, whole-epoch crash 10-14%, whole-epoch freeze 0-13%, 75 s crash under a 5000 bps participation floor 0% in 3 of 3 runs.
+- When a validator stays on the weight list, its lost share goes to the other validators. When the floor removes it from the list, its target is not pulled from the accumulator (runs 2 and 3, where balances were recorded).
+- In run 2, after a 57 s freeze, validator 3 was absent from the weight list for the next two epochs, then recovered. 0 block hash mismatches. Cause unknown; node logs were not kept.
+
+What it does not show:
+
+- The local network pays by weight only. PR #179 (open) would blend weight into a stake-based target; its effect is not measured here.
+- 120 s epochs on one laptop, 3 runs per condition. Mainnet epochs are 24 h.
+- Delegation was not tested. The effect on delegators is analysis from the contract code.
+- Mainnet and testnet were only read, never written to.
+
+Mistakes and failed runs:
+
+1. From the source alone I first concluded the weights are never used for payouts. The local measurement contradicted this and led to the July artifact.
+2. The first two background runs hung: `rewards_probe.py` read the runner's argument (`3`) as the RPC URL, so every `cast` call failed and the wait loop never ended. Fixed; those runs produced no data.
+3. Run 1 did not record accumulator and distributor balances. Added for runs 2 and 3.
+4. My first mainnet watcher stopped during the day, and the restarted one first compared the wrong blocks: rewards are paid in the last block of the epoch, not the first block of the next. Re-read from the close block while the RPC still held the state.

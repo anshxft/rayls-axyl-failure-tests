@@ -9,7 +9,7 @@ export LIBCLANG_PATH="$(dirname "$SO")" BINDGEN_EXTRA_CLANG_ARGS="-I$(gcc -print
 cd "$LAB/$(cat "$LAB/current" 2>/dev/null || echo axyl)/etc/test-network"
 
 cp .env.example .env
-sed -i 's/^NUM_OBSERVERS=.*/NUM_OBSERVERS=0/; s/^LOG_LEVEL=.*/LOG_LEVEL="v"/; s/^COMPILER_THREADS=.*/COMPILER_THREADS="4"/; s/^RAYLS_NETWORK=.*/RAYLS_NETWORK="local"/' .env
+sed -i 's/^NUM_OBSERVERS=.*/NUM_OBSERVERS=0/; s/^LOG_LEVEL=.*/LOG_LEVEL="v"/; s/^COMPILER_THREADS=.*/COMPILER_THREADS="4"/; s/^RAYLS_NETWORK=.*/RAYLS_NETWORK="local"/; s/^EPOCH_DURATION=.*/EPOCH_DURATION=${EPOCH_DURATION:-120}/' .env
 cat > accounts.yaml <<EOF
 ---
 "$ADDR":
