@@ -1,0 +1,11 @@
+relayed txs read       352   (blocks 25,711,709 - 25,917,900)
+sent by a user         0   (all by 1 relayer address)
+  shield               131
+  unshield             105
+  shielded payment     42
+  register             31
+  swap or DvP          29
+
+shielded payments      42
+  with a user address in input      0   (searched all 551 users)
+  with a user address in transfers  0

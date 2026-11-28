@@ -77,3 +77,24 @@ Z1 to Z5 ran on the `main` branch build in `AXYL_COMMIT.txt`. Z5m and the week 2
 | Live close of epoch 206 (block 15,000,827) | all 8 validators credited exactly 2,465.75 RLS, including one that led 3 rounds |
 
 The local network pays by weight because its genesis deploys a `RewardDistributor` artifact from July 2026; mainnet and testnet pay by stake. Read the week 3 section of `CLAIMS_AND_LIMITS.md` before quoting any of these.
+
+## Week 4: Enygma Public, private but auditable payments
+
+Read-only checks of Enygma Public, the shielded payments pilot on the Rayls Public Chain testnet (chain ID 7295799), plus four transactions from my own wallet (@alanxft) on 28 Nov 2026. Scripts and data are in `enygma/`.
+
+| Check | Result |
+|---|---|
+| Public send vs shielded send to the same account (`show_e.py tx`) | public: both addresses and the amount in the tx; shielded: none of the three |
+| Every successful tx to the Enygma relay, blocks 25,711,709 to 25,917,900 (`scan_relay.py`, `analyze_scan.py`) | 352 txs, all sent by one relayer address; 42 shielded payments, 0 with any of the 551 registered user addresses in input or token transfers |
+| Auditor copies in the UserRegistry `0xa473…19e9` (`show_e.py registry`) | 552 of 552 accounts have one; each 1,088 bytes (ML-KEM-768 ciphertext size); auditor public key 1,184 bytes; 7 auditor accounts |
+| Verified source of the shared vault, RLS vault and relay (`contracts_check.json`) | no freeze, pause or blacklist function; lock/unlock/nullify only for the DvP role; upgrades by `OwnerMultisig`, 2 confirmations |
+| Edge linking: unshields whose amount matches exactly one earlier shield from another address | 1 of 105 |
+
+| My transactions | Hash |
+|---|---|
+| Shield 10 USDr | `0x3eda42ab6d328f43be7d7d864850026fde37da8a9899810e18df15f097eb1596` |
+| Shielded send, 37 RLS to @ihor | `0xa94e201c9a050f6a0d25826113d1b568f5c27a9bbcee2c348e1eae7ec6fec13e` |
+| Unshield 2 USDr | `0xae933e7b7bf0fcbfeb9433644a774638abbf5124ce970490813bff50712784b1` |
+| Public send, 1.25 USDr to @ihor | `0x81b677f44d026d26205156c02ce4eb7e36ba225a48e92fc0ba7a0e24474070ab` |
+
+Rerun: `python scan_relay.py && python analyze_scan.py` (needs `web3`), then `python show_e.py tx|scan|registry|contracts`. Read the week 4 section of `CLAIMS_AND_LIMITS.md` before quoting any of these.

@@ -1,0 +1,6 @@
+SharedVault(impl)      freeze/pause/blacklist: none
+EnygmaRelay            freeze/pause/blacklist: none
+Erc20CoinVault(RLS)    freeze/pause/blacklist: none
+
+lockCoin / nullifyCoin    onlyRole(DvpRole), need the note's nullifier
+upgrade (_authorizeUpgrade) onlyRole(ownerRole) = OwnerMultisig, 2 confirmations

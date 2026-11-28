@@ -1,0 +1,70 @@
+{
+ "checked_at": "2026-11-28 (UTC ~06:47-06:52)",
+ "network": "Rayls Public Chain testnet, chain ID 7295799",
+ "wallet": "https://enygma-testnet.rayls.com",
+ "explorer": "https://testnet-explorer.rayls.com",
+ "account": {
+  "username": "@alanxft",
+  "evm": "0x4463BEa952B7399B5984Cc4b0f1198Bf22583324"
+ },
+ "contracts": {
+  "EnygmaRelay": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+  "SharedVaultProxy": "0x9C5Ad5e5Ea5b5910E7fD1E1CC7b70ce0e4bF06c2",
+  "notes_contract_emitting_Nullifier_Commitment_EncryptedNote": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+  "relayer_EOA_tx_sender": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+  "fee_receiver": "0x71AF09966CBED4434ccA97c40Fa38B8083548B95"
+ },
+ "txs": {
+  "shield_10_USDr": {
+   "hash": "0x3eda42ab6d328f43be7d7d864850026fde37da8a9899810e18df15f097eb1596",
+   "block": 25914069,
+   "proof_bytes": 256,
+   "proof_time_s": 1.8,
+   "public_sees": "user address 0x4463..3324 sends 10 USDr into the vault; 0.025 USDr fee (0.25%); relayer sends 19.95 RLS commission",
+   "user_address_in_raw_input": true
+  },
+  "private_send_37_RLS_to_@ihor": {
+   "hash": "0xa94e201c9a050f6a0d25826113d1b568f5c27a9bbcee2c348e1eae7ec6fec13e",
+   "block": 25914373,
+   "proof_bytes": 256,
+   "proof_time_s": 1.7,
+   "tx_from": "relayer 0xa5f0..0Ac8",
+   "tx_to": "EnygmaRelay",
+   "only_token_transfer": "11.399 RLS relayer -> fee receiver (15% Rayls Foundation commission)",
+   "events": [
+    "PriceUsed",
+    "Nullifier x1",
+    "Commitment x3",
+    "EncryptedNote x3",
+    "Transfer (fee)",
+    "FeeSettled"
+   ],
+   "sender_address_in_raw_input": false,
+   "recipient_address_in_raw_input": false,
+   "amount_37e18_in_raw_input": false,
+   "gas_fee_paid_RLS": 87.4,
+   "wallet_preview": "Public: That a payment happened / Hidden: Who paid whom, and how much / Auditor: @alanxft paid @ihor ..."
+  },
+  "unshield_2_USDr": {
+   "hash": "0xae933e7b7bf0fcbfeb9433644a774638abbf5124ce970490813bff50712784b1",
+   "block": 25914519,
+   "proof_bytes": 256,
+   "proof_time_s": 4.6,
+   "public_sees": "vault 0x9C5A.. pays 2 USDr to user address 0x4463..3324; 0.005 USDr fee (0.25%)"
+  },
+  "public_send_1.25_USDr_to_@ihor": {
+   "hash": "0x81b677f44d026d26205156c02ce4eb7e36ba225a48e92fc0ba7a0e24474070ab",
+   "block": 25918549,
+   "tx_from": "relayer 0xa5f0..0Ac8",
+   "tx_to": "EnygmaRelay",
+   "public_sees": "Transfer 1.25 USDr from 0x4463..3324 (me) to 0x0d36..1a7b (@ihor); 11.76 RLS fee commission",
+   "sender_address_in_raw_input": true,
+   "recipient_address_in_raw_input": true,
+   "wallet_preview": "Public: @alanxft sent @ihor 1.25 $USDr / Auditor: The same as everyone"
+  }
+ },
+ "recipient": {
+  "username": "@ihor",
+  "evm": "0x0d3654e9c8382a63a4c78b8d8193f38671121a7b"
+ }
+}

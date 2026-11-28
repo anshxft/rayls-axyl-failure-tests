@@ -87,3 +87,25 @@ Mistakes and failed runs:
 2. The first two background runs hung: `rewards_probe.py` read the runner's argument (`3`) as the RPC URL, so every `cast` call failed and the wait loop never ended. Fixed; those runs produced no data.
 3. Run 1 did not record accumulator and distributor balances. Added for runs 2 and 3.
 4. My first mainnet watcher stopped during the day, and the restarted one first compared the wrong blocks: rewards are paid in the last block of the epoch, not the first block of the next. Re-read from the close block while the RPC still held the state.
+
+## Week 4: Enygma Public (testnet pilot)
+
+What it shows:
+
+- In my shielded send (`0xa94e…c13e`), neither my address, nor the recipient's, nor the amount appears in the transaction input or in any token transfer. The tx is sent by the relayer; the only token transfer is the 11.4 RLS fee commission. In my public send (`0x81b6…70ab`) all three appear.
+- Across all 352 successful transactions to the Enygma relay (blocks 25,711,709 to 25,917,900), every one was sent by the same relayer address, and none of the 42 shielded payments contains any of the 551 registered user addresses (the relayer and fee receiver excluded) in its input or token transfers.
+- All 552 registered accounts have an audit ciphertext in the UserRegistry; each is 1,088 bytes, and the auditor public key is 1,184 bytes, which are the ML-KEM-768 ciphertext and public-key sizes. I can see that the copies exist; I cannot decrypt them.
+- The verified source of SharedVault, the RLS Erc20CoinVault and EnygmaRelay contains no freeze, pause or blacklist function. `lockCoin`, `unlockCoin` and `nullifyCoin` require the DvP role and a note's nullifier. Upgrades require the owner role, held by `OwnerMultisig` (threshold 2).
+
+What it does not show:
+
+- That the auditor can actually decrypt every payment: only Rayls holds the auditor key on testnet. The auditor screen I describe is the wallet's public demo with sample data.
+- Anything about mainnet: Enygma Public is a testnet pilot.
+- Linkability in general. Shields and unshields are public by design; my amount-matching check is one simple heuristic (1 of 105 unshields matched exactly one earlier shield from another address). Timing and other analysis were not tried.
+- Who the OwnerMultisig owners are, or how many there are: the contract exposes the threshold (2) but my calls to list owners failed.
+
+Classification notes and mistakes:
+
+1. My first classifier counted the relayer and the fee receiver as users, because both are registered accounts, and treated gas paid from shielded RLS as unshields. Fixed by excluding the relayer, fee receiver and contracts.
+2. It then flagged 9 "shielded payments" with a user address in the input. All 9 were test NFT mints or shields relayed through the gas forwarder (ERC-1155 `TransferSingle` or an ERC-721 mint in the same tx), not payments. They are now classified as NFT transactions.
+3. USDr shields go through a different one-time deposit address each time before reaching the shared vault; the classifier treats user -> address -> vault as a shield.

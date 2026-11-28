@@ -1,0 +1,12 @@
+public send    0x81b677f4...4070ab
+   sent by        relayer 0xa5f0...0Ac8
+   my address     FOUND
+   @ihor          FOUND
+   amount         FOUND
+
+shielded send  0xa94e201c...fec13e
+   sent by        relayer 0xa5f0...0Ac8
+   my address     not found
+   @ihor          not found
+   amount         not found
+

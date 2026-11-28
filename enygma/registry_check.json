@@ -1,0 +1,39 @@
+{
+ "registry": "0xa473291ffb33e2276f364fae169f03c4406719e9",
+ "block": 25919631,
+ "owner": "0xBf099175a241194C38E977735D59CCb22596d775",
+ "auditor_accounts": [
+  "0x71AF09966CBED4434ccA97c40Fa38B8083548B95",
+  "0x3bffB10F6F17F15164Fbc0416f1Bc42C56b2C191",
+  "0xD04004A3715f8428674A01FFDe2069C181d4b0fd",
+  "0x23c5a5138AD66fF376A7a20248eC47A64d7B3Fc9",
+  "0x67359D4ed15116FC5d15C96D0F0b049baE34688F",
+  "0x7Dd26477c7F86A1d4CDfaEb73741577DEF7905Ef",
+  "0xF52B7eba863eE3378CC9DD60EFd62Df1BB08F567"
+ ],
+ "auditor_public_key_bytes": 1184,
+ "import_open": false,
+ "registration_fee": 0,
+ "me": {
+  "username": "alanxft",
+  "registered": true,
+  "mlkem_ct_bytes": 1088,
+  "aes_ct_bytes": 92,
+  "mlkem_ct_first16": "ef7c9f145d3a1fc51bde9ca7e3ef870b"
+ },
+ "user_count": 552,
+ "mlkem_ct_len_counts": {
+  "1088": 552
+ },
+ "aes_ct_len_counts": {
+  "92": 552
+ },
+ "users_without_escrow": 0,
+ "owner_is_contract": true,
+ "owner_safe": {
+  "name": "OwnerMultisig",
+  "threshold": 2,
+  "owner_count": 0,
+  "proposal_count": 24
+ }
+}
