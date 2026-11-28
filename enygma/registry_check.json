@@ -21,12 +21,12 @@
   "aes_ct_bytes": 92,
   "mlkem_ct_first16": "ef7c9f145d3a1fc51bde9ca7e3ef870b"
  },
- "user_count": 552,
+ "user_count": 553,
  "mlkem_ct_len_counts": {
-  "1088": 552
+  "1088": 553
  },
  "aes_ct_len_counts": {
-  "92": 552
+  "92": 553
  },
  "users_without_escrow": 0,
  "owner_is_contract": true,
@@ -35,5 +35,6 @@
   "threshold": 2,
   "owner_count": 0,
   "proposal_count": 24
- }
+ },
+ "note": "re-read after @alantest2 registered: 553 of 553"
 }
