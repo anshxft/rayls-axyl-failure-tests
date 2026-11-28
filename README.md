@@ -89,6 +89,11 @@ Read-only checks of Enygma Public, the shielded payments pilot on the Rayls Publ
 | Auditor copies in the UserRegistry `0xa473…19e9` (`show_e.py registry`) | 552 of 552 accounts have one; each 1,088 bytes (ML-KEM-768 ciphertext size); auditor public key 1,184 bytes; 7 auditor accounts |
 | Verified source of the shared vault, RLS vault and relay (`contracts_check.json`) | no freeze, pause or blacklist function; lock/unlock/nullify only for the DvP role; upgrades by `OwnerMultisig`, 2 confirmations |
 | Edge linking: unshields whose amount matches exactly one earlier shield from another address | 1 of 105 |
+| Six shielded USDr payments, @alantest2 to @alanxft (`bench_usdr.py`) | 6 of 6 succeeded; 0 with sender, recipient or amount in the tx; no USDr transfer event; proof 3.9 to 5.3 s; relayer to confirmed 2.3 to 2.5 s; gas 2.04M to 2.25M |
+| Recipient side (wallet history of @alanxft) | "Received +X $USDr" with no sender; wallet breakdown: "Sender: No address is in it" |
+| New account @alantest2 registered | its 1,088-byte auditor copy appeared in the registry right away (553 of 553) |
+| Anonymity set (`analyze_privacy.py`, all vault events since deployment) | each of 44 shielded payments in the USDr/RLS vaults made with at least 204 notes in the vault, at least 152 unspent |
+| Median gas by kind, 352 relayed txs | shielded payment 2.43M, unshield 2.71M, shield 1.43M, public send via relay 1.54M |
 
 | My transactions | Hash |
 |---|---|
@@ -96,5 +101,7 @@ Read-only checks of Enygma Public, the shielded payments pilot on the Rayls Publ
 | Shielded send, 37 RLS to @ihor | `0xa94e201c9a050f6a0d25826113d1b568f5c27a9bbcee2c348e1eae7ec6fec13e` |
 | Unshield 2 USDr | `0xae933e7b7bf0fcbfeb9433644a774638abbf5124ce970490813bff50712784b1` |
 | Public send, 1.25 USDr to @ihor | `0x81b677f44d026d26205156c02ce4eb7e36ba225a48e92fc0ba7a0e24474070ab` |
+| Shielded send, 2.4 USDr, @alantest2 to @alanxft | `0x6b92b077438d36a1a640f8e4016fab9cf5f6207807712da43cb496d2d5cf5aab` |
+| Shielded sends, 0.11 to 0.15 USDr | see `enygma/bench_usdr.json` |
 
-Rerun: `python scan_relay.py && python analyze_scan.py` (needs `web3`), then `python show_e.py tx|scan|registry|contracts`. Read the week 4 section of `CLAIMS_AND_LIMITS.md` before quoting any of these.
+Rerun: `python scan_relay.py && python analyze_scan.py && python analyze_privacy.py && python bench_usdr.py` (needs `web3`), then `python show_e.py tx|scan|registry|contracts`. Read the week 4 section of `CLAIMS_AND_LIMITS.md` before quoting any of these.

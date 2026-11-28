@@ -61,10 +61,57 @@
    "sender_address_in_raw_input": true,
    "recipient_address_in_raw_input": true,
    "wallet_preview": "Public: @alanxft sent @ihor 1.25 $USDr / Auditor: The same as everyone"
+  },
+  "shielded_USDr_2.4_alantest2_to_alanxft": {
+   "hash": "0x6b92b077438d36a1a640f8e4016fab9cf5f6207807712da43cb496d2d5cf5aab",
+   "block": 25924688,
+   "from": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+   "gasUsed": 2074504,
+   "sender_in_input": false,
+   "recipient_in_input": false,
+   "amount_in_input": false,
+   "transfers": [
+    [
+     "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+     "0x9c5ad5e5ea5b5910e7fd1e1cc7b70ce0e4bf06c2",
+     "0x57029f958917c80db8cce0ab02d380fe9778b6c3",
+     152.9418749628926
+    ],
+    [
+     "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+     "0x57029f958917c80db8cce0ab02d380fe9778b6c3",
+     "0x71af09966cbed4434cca97c40fa38b8083548b95",
+     19.948940212551207
+    ],
+    [
+     "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+     "0x57029f958917c80db8cce0ab02d380fe9778b6c3",
+     "0xa5f0c684eb49866a9f62f901cd85f98a19da0ac8",
+     132.9929347503414
+    ]
+   ],
+   "n_logs": 14,
+   "proof_time_s": 5.3,
+   "proof_bytes": 256,
+   "gas_fee_RLS": 152.94
   }
  },
  "recipient": {
   "username": "@ihor",
   "evm": "0x0d3654e9c8382a63a4c78b8d8193f38671121a7b"
+ },
+ "second_account": {
+  "username": "@alantest2",
+  "evm": "0x4DD68cB50b9BB58DBF8DFf0ddA7fD217DCADF58c",
+  "registered": "0xaef9cd6c...84ab2ac1",
+  "shield_4.9775_USDr": "0x679b8b96807b1b9757b2f38da7aaca787854dcc77fbb74cc807b09419dcde205",
+  "shield_2000_RLS": "0x6baf8abf...c02ae5be"
+ },
+ "recipient_side_check": {
+  "account": "@alanxft",
+  "what_it_shows": "6 entries 'Received +X $USDr' with time and tx hash; no sender name or address anywhere",
+  "sender_side_for_same_txs": "@alantest2 Activity shows 'Sent -X $USDr ... to @alanxft'",
+  "wallet_explainer_recipient": "Sender: 'No address is in it' (Hidden, Auditor sees it); Amount: 3 commitments (Hidden, Auditor sees it); notes: 3 encrypted notes, 1196 bytes each",
+  "checked": "2026-11-28 ~14:37 IST"
  }
 }

@@ -10,24 +10,25 @@ import sys
 from web3 import Web3
 
 RPC = "https://testnet-rpc.rayls.com"
-ME, IHOR = "4463bea952b7399b5984cc4b0f1198bf22583324", "0d3654e9c8382a63a4c78b8d8193f38671121a7b"
-TXS = [("public send  ", "0x81b677f44d026d26205156c02ce4eb7e36ba225a48e92fc0ba7a0e24474070ab"),
-       ("shielded send", "0xa94e201c9a050f6a0d25826113d1b568f5c27a9bbcee2c348e1eae7ec6fec13e")]
+ALANXFT, IHOR, ALANTEST2 = ("4463bea952b7399b5984cc4b0f1198bf22583324", "0d3654e9c8382a63a4c78b8d8193f38671121a7b",
+                            "4dd68cb50b9bb58dbf8dff0dda7fd217dcadf58c")
+TXS = [  # label, hash, sender, recipient, amount in USDr
+    ("public send   1.25 USDr", "0x81b677f44d026d26205156c02ce4eb7e36ba225a48e92fc0ba7a0e24474070ab", ALANXFT, IHOR, 1.25),
+    ("shielded send 2.4 USDr ", "0x6b92b077438d36a1a640f8e4016fab9cf5f6207807712da43cb496d2d5cf5aab", ALANTEST2, ALANXFT, 2.4)]
 w3 = lambda: Web3(Web3.HTTPProvider(RPC, request_kwargs={"timeout": 90}))
 yn = lambda b: "FOUND" if b else "not found"
 
 
 def tx():
     w = w3()
-    for name, h in TXS:
+    for name, h, frm, to, amount in TXS:
         t = w.eth.get_transaction(h)
         inp = t["input"].hex().lower()
         print(f"{name}  {h[:10]}...{h[-6:]}")
-        print(f"   sent by        relayer {t['from'][:6]}...{t['from'][-4:]}")
-        print(f"   my address     {yn(ME in inp)}")
-        print(f"   @ihor          {yn(IHOR in inp)}")
-        amt = format(int(1.25e18), "x") if "public" in name else format(37 * 10**18, "x")
-        print(f"   amount         {yn(amt in inp)}\n")
+        print(f"   sent by          relayer {t['from'][:6]}...{t['from'][-4:]}")
+        print(f"   sender address   {yn(frm in inp)}")
+        print(f"   recipient addr   {yn(to in inp)}")
+        print(f"   amount           {yn(format(round(amount * 10**18), 'x') in inp)}\n")
 
 
 def scan():

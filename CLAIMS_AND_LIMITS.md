@@ -97,6 +97,11 @@ What it shows:
 - All 552 registered accounts have an audit ciphertext in the UserRegistry; each is 1,088 bytes, and the auditor public key is 1,184 bytes, which are the ML-KEM-768 ciphertext and public-key sizes. I can see that the copies exist; I cannot decrypt them.
 - The verified source of SharedVault, the RLS Erc20CoinVault and EnygmaRelay contains no freeze, pause or blacklist function. `lockCoin`, `unlockCoin` and `nullifyCoin` require the DvP role and a note's nullifier. Upgrades require the owner role, held by `OwnerMultisig` (threshold 2).
 
+- Six shielded USDr payments from a second account of mine (@alantest2) to @alanxft all succeeded. None contains either address or the amount in its input, and none emits a USDr transfer event; only RLS gas moves (vault to relay to relayer and fee receiver).
+- The recipient's wallet history shows "Received +X $USDr" with no sender, while the sender's shows "to @alanxft". I could compare both because I control both accounts.
+- Counting every Commitment and Nullifier event of the USDr and RLS vaults since deployment, each of the 44 shielded payments in those vaults was made when the vault held at least 204 notes, at least 152 unspent. The older RLS vault (0x1edb) is left out: its event counts are inconsistent (more nullifiers than commitments).
+- Timings come from the wallet's status line, logged in the page: proof 3.9 to 5.3 s (5 payments), relayer hand-off to confirmed 2.3 to 2.5 s (3 payments). Passkey approval time is excluded.
+
 What it does not show:
 
 - That the auditor can actually decrypt every payment: only Rayls holds the auditor key on testnet. The auditor screen I describe is the wallet's public demo with sample data.
@@ -109,3 +114,4 @@ Classification notes and mistakes:
 1. My first classifier counted the relayer and the fee receiver as users, because both are registered accounts, and treated gas paid from shielded RLS as unshields. Fixed by excluding the relayer, fee receiver and contracts.
 2. It then flagged 9 "shielded payments" with a user address in the input. All 9 were test NFT mints or shields relayed through the gas forwarder (ERC-1155 `TransferSingle` or an ERC-721 mint in the same tx), not payments. They are now classified as NFT transactions.
 3. USDr shields go through a different one-time deposit address each time before reaching the shared vault; the classifier treats user -> address -> vault as a shield.
+4. My first attempt at a 10-payment benchmark used an in-page queue that clicked Send while a passkey prompt was still open; it stalled the wallet. Only payments that reached "Done" are counted (6). The first two have no relayer-to-confirmed timing.

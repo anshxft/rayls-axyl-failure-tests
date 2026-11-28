@@ -1,0 +1,115 @@
+{
+ "summary": {
+  "payments": 6,
+  "succeeded": 6,
+  "with_sender_recipient_or_amount_in_input": 0,
+  "with_any_usdr_transfer_event": 0,
+  "gas_median": 2062749,
+  "gas_min": 2039117,
+  "gas_max": 2245688,
+  "proof_s": [
+   5.3,
+   5.2,
+   4.3,
+   4.9,
+   3.9
+  ],
+  "approve_to_done_s": [
+   20.9,
+   12.8,
+   12.3
+  ],
+  "sent_to_done_s": [
+   2.3,
+   2.5,
+   2.5
+  ],
+  "fee_rls_each": 152.94
+ },
+ "rows": [
+  {
+   "amount_usdr": 2.4,
+   "hash": "0x6b92b077438d36a1a640f8e4016fab9cf5f6207807712da43cb496d2d5cf5aab",
+   "block": 25924688,
+   "status": 1,
+   "tx_from": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+   "gas_used": 2074504,
+   "sender_in_input": false,
+   "recipient_in_input": false,
+   "amount_in_input": false,
+   "usdr_transfer_events": 0,
+   "proof_s": 5.3
+  },
+  {
+   "amount_usdr": 0.11,
+   "hash": "0x898d06d8b481ba1a690be7aa80ccafb0449e13b9eaa65851b1f93885c81ed4fd",
+   "block": 25925179,
+   "status": 1,
+   "tx_from": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+   "gas_used": 2039117,
+   "sender_in_input": false,
+   "recipient_in_input": false,
+   "amount_in_input": false,
+   "usdr_transfer_events": 0,
+   "proof_s": 5.2
+  },
+  {
+   "amount_usdr": 0.12,
+   "hash": "0x414a6c9efd8f1c396445219f98862ecb5f711767e7215c2bf2baaddb3cfbeee9",
+   "block": 25925410,
+   "status": 1,
+   "tx_from": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+   "gas_used": 2245688,
+   "sender_in_input": false,
+   "recipient_in_input": false,
+   "amount_in_input": false,
+   "usdr_transfer_events": 0,
+   "proof_s": null
+  },
+  {
+   "amount_usdr": 0.13,
+   "hash": "0x4b187226b2c5524bbd6c3be044d51140b241b1b6c6bd1c53dc74479ad22e6288",
+   "block": 25927341,
+   "status": 1,
+   "tx_from": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+   "gas_used": 2050994,
+   "sender_in_input": false,
+   "recipient_in_input": false,
+   "amount_in_input": false,
+   "usdr_transfer_events": 0,
+   "proof_s": 4.3,
+   "approve_to_done_s": 20.9,
+   "sent_to_done_s": 2.3
+  },
+  {
+   "amount_usdr": 0.14,
+   "hash": "0xf184d0894779eb1e6aae8805727ef85bcd16ac227fa0a085ca85145ca5c4bf40",
+   "block": 25927560,
+   "status": 1,
+   "tx_from": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+   "gas_used": 2078630,
+   "sender_in_input": false,
+   "recipient_in_input": false,
+   "amount_in_input": false,
+   "usdr_transfer_events": 0,
+   "proof_s": 4.9,
+   "approve_to_done_s": 12.8,
+   "sent_to_done_s": 2.5
+  },
+  {
+   "amount_usdr": 0.15,
+   "hash": "0xe0dbc11606443aaaa517db78a79e64ef4e7f86e735b31d28f3c62bfca0931801",
+   "block": 25928000,
+   "status": 1,
+   "tx_from": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+   "gas_used": 2047513,
+   "sender_in_input": false,
+   "recipient_in_input": false,
+   "amount_in_input": false,
+   "usdr_transfer_events": 0,
+   "proof_s": 3.9,
+   "approve_to_done_s": 12.3,
+   "sent_to_done_s": 2.5
+  }
+ ]
+}

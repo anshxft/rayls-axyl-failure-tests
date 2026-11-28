@@ -1,0 +1,1451 @@
+{
+ "blocks": [
+  25661709,
+  25923592
+ ],
+ "seconds_per_block": 0.547,
+ "vault_totals": {
+  "SharedVault (USDr)": {
+   "commitments": 364,
+   "nullifiers": 135
+  },
+  "Erc20CoinVault (RLS)": {
+   "commitments": 748,
+   "nullifiers": 214
+  },
+  "Erc20CoinVault (RLS, older)": {
+   "commitments": 213,
+   "nullifiers": 342
+  }
+ },
+ "anonymity_set": {
+  "payments": 68,
+  "notes_before_min": 31,
+  "notes_before_median": 237,
+  "unspent_before_min": -124,
+  "unspent_before_median": 179
+ },
+ "gas_by_kind": {
+  "unshield": {
+   "n": 105,
+   "median": 2711208,
+   "min": 2067621,
+   "max": 2969238
+  },
+  "shielded payment": {
+   "n": 42,
+   "median": 2426466,
+   "min": 1156963,
+   "max": 3681655
+  },
+  "shield": {
+   "n": 131,
+   "median": 1425583,
+   "min": 214865,
+   "max": 2587686
+  },
+  "register": {
+   "n": 31,
+   "median": 2168315,
+   "min": 2166715,
+   "max": 2171539
+  },
+  "swap or DvP": {
+   "n": 29,
+   "median": 1842058,
+   "min": 1733334,
+   "max": 2266245
+  },
+  "NFT shield or unshield": {
+   "n": 10,
+   "median": 1519770,
+   "min": 1483156,
+   "max": 2507146
+  },
+  "public send": {
+   "n": 1,
+   "median": 1538012,
+   "min": 1538012,
+   "max": 1538012
+  },
+  "admin (config)": {
+   "n": 3,
+   "median": 196010,
+   "min": 28696,
+   "max": 1794076
+  }
+ },
+ "linking": {
+  "unshields": 105,
+  "with_no_matching_shield": 103,
+  "with_exactly_one_matching_shield": 1,
+  "exactly_one_and_different_address": 1,
+  "to_an_address_that_shielded_the_same_amount": 0,
+  "median_matching_shields": 0
+ },
+ "anon_rows": [
+  {
+   "hash": "0x7770c41a926106a1abef422a5209d23dc1498f8ae12f4dc46d47ee0e31dfe94f",
+   "vault": "SharedVault (USDr)",
+   "notes_before": 359,
+   "unspent_before": 227
+  },
+  {
+   "hash": "0xa94e201c9a050f6a0d25826113d1b568f5c27a9bbcee2c348e1eae7ec6fec13e",
+   "vault": "Erc20CoinVault (RLS)",
+   "notes_before": 704,
+   "unspent_before": 498
+  },
+  {
+   "hash": "0x4f833d8e68d5e9044cfd85436706b80467e6e63ec44fc928ae86918821a5c802",
+   "vault": "Erc20CoinVault (RLS)",
+   "notes_before": 691,
+   "unspent_before": 487
+  },
+  {
+   "hash": "0x44934dbdf8bcb131318358221e602579244b79c589ecca0b160195537b4952bc",
+   "vault": "Erc20CoinVault (RLS, older)",
+   "notes_before": 205,
+   "unspent_before": -124
+  },
+  {
+   "hash": "0x44934dbdf8bcb131318358221e602579244b79c589ecca0b160195537b4952bc",
+   "vault": "Erc20CoinVault (RLS)",
+   "notes_before": 689,
+   "unspent_before": 486
+  },
+  {
+   "hash": "0x9073c7682b7f3cb112cc1e72d1b27ea82bd6200efcc4cad9f07bc1e7c8276ca4",
+   "vault": "Erc20CoinVault (RLS, older)",
+   "notes_before": 203,
+   "unspent_before": -124
+  },
+  {
+   "hash": "0x9073c7682b7f3cb112cc1e72d1b27ea82bd6200efcc4cad9f07bc1e7c8276ca4",
+   "vault": "Erc20CoinVault (RLS)",
+   "notes_before": 666,
+   "unspent_before": 472
+  },
+  {
+   "hash": "0x3784a3f380bbf3702442001ce9cfa94d37fa228a4cf6968b66957d38a327a162",
+   "vault": "Erc20CoinVault (RLS, older)",
+   "notes_before": 201,
+   "unspent_before": -124
+  },
+  {
+   "hash": "0x3784a3f380bbf3702442001ce9cfa94d37fa228a4cf6968b66957d38a327a162",
+   "vault": "Erc20CoinVault (RLS)",
+   "notes_before": 651,
+   "unspent_before": 464
+  },
+  {
+   "hash": "0x09f93db4ed1e730378fb9259dcb55d284a30418e0c026f03a7313d30480966ef",
+   "vault": "Erc20CoinVault (RLS)",
+   "notes_before": 622,
+   "unspent_before": 443
+  },
+  {
+   "hash": "0x20f93e2d2cdabe4c646aba712d1779a876735b392fa1c3c300a084c636a8cfda",
+   "vault": "Erc20CoinVault (RLS, older)",
+   "notes_before": 195,
+   "unspent_before": -121
+  },
+  {
+   "hash": "0x20f93e2d2cdabe4c646aba712d1779a876735b392fa1c3c300a084c636a8cfda",
+   "vault": "Erc20CoinVault (RLS)",
+   "notes_before": 614,
+   "unspent_before": 439
+  },
+  {
+   "hash": "0x54a422daefb9423efbf0ee161f9d3914daca2ea97be09033593b6e459cbdac00",
+   "vault": "Erc20CoinVault (RLS, older)",
+   "notes_before": 175,
+   "unspent_before": -104
+  },
+  {
+   "hash": "0x54a422daefb9423efbf0ee161f9d3914daca2ea97be09033593b6e459cbdac00",
+   "vault": "Erc20CoinVault (RLS)",
+   "notes_before": 524,
+   "unspent_before": 372
+  },
+  {
+   "hash": "0xfde8f3d12acca487f52af79a126f6baee13b8caa1c5b34ae226cd38b20948103",
+   "vault": "SharedVault (USDr)",
+   "notes_before": 289,
+   "unspent_before": 190
+  },
+  {
+   "hash": "0x721b1fe3b07e5ce08feadc2c83718b4fc1204c88bf6839e5d9bed95f04c75f4b",
+   "vault": "SharedVault (USDr)",
+   "notes_before": 286,
+   "unspent_before": 189
+  },
+  {
+   "hash": "0x44768cb38bbcbb859bab4b00994c422886c7650780d7a5c83a0a4c440742a50c",
+   "vault": "SharedVault (USDr)",
+   "notes_before": 281,
+   "unspent_before": 187
+  },
+  {
+   "hash": "0x12fd3da83c606756f92891fb9c624e3cae21cef6558feeba405e867fda8fc5c4",
+   "vault": "SharedVault (USDr)",
+   "notes_before": 272,
+   "unspent_before": 181
+  },
+  {
+   "hash": "0x9038a26db0adb61bd0b2b3f29eed46566be9aeb29b7111a8a998612635654dee",
+   "vault": "SharedVault (USDr)",
+   "notes_before": 269,
+   "unspent_before": 182
+  },
+  {
+   "hash": "0x9038a26db0adb61bd0b2b3f29eed46566be9aeb29b7111a8a998612635654dee",
+   "vault": "Erc20CoinVault (RLS, older)",
+   "notes_before": 142,
+   "unspent_before": -76
+  },
+  {
+   "hash": "0x9038a26db0adb61bd0b2b3f29eed46566be9aeb29b7111a8a998612635654dee",
+   "vault": "Erc20CoinVault (RLS)",
+   "notes_before": 407,
+   "unspent_before": 297
+  },
+  {
+   "hash": "0x2212d0e294b947541a98236db531905c3127661c40320312249550a6ff0b82b1",
+   "vault": "SharedVault (USDr)",
+   "notes_before": 266,
+   "unspent_before": 181
+  },
+  {
+   "hash": "0x85c450226801e059f2b24a425cf7892f12b58de877391c113a6beb5a567c3ac4",
+   "vault": "SharedVault (USDr)",
+   "notes_before": 263,
+   "unspent_before": 180
+  },
+  {
+   "hash": "0x85c450226801e059f2b24a425cf7892f12b58de877391c113a6beb5a567c3ac4",
+   "vault": "Erc20CoinVault (RLS, older)",
+   "notes_before": 136,
+   "unspent_before": -73
+  },
+  {
+   "hash": "0x85c450226801e059f2b24a425cf7892f12b58de877391c113a6beb5a567c3ac4",
+   "vault": "Erc20CoinVault (RLS)",
+   "notes_before": 394,
+   "unspent_before": 292
+  },
+  {
+   "hash": "0xad01fa56abd5fe967776c79f2969566cb3a267bb8babafd207519e6d0da75aed",
+   "vault": "Erc20CoinVault (RLS, older)",
+   "notes_before": 133,
+   "unspent_before": -72
+  },
+  {
+   "hash": "0xad01fa56abd5fe967776c79f2969566cb3a267bb8babafd207519e6d0da75aed",
+   "vault": "Erc20CoinVault (RLS)",
+   "notes_before": 390,
+   "unspent_before": 290
+  },
+  {
+   "hash": "0x04c3faaef01ba1ccab539d6c5ebdb1b08e5cc0a23e41d4dcba89bb6d818f685f",
+   "vault": "Erc20CoinVault (RLS, older)",
+   "notes_before": 131,
+   "unspent_before": -72
+  },
+  {
+   "hash": "0x04c3faaef01ba1ccab539d6c5ebdb1b08e5cc0a23e41d4dcba89bb6d818f685f",
+   "vault": "Erc20CoinVault (RLS)",
+   "notes_before": 388,
+   "unspent_before": 289
+  },
+  {
+   "hash": "0x5edab5c3f6ca785c2f6f05c2b488681ba1c124f3d062f991ebcb2b923bf723d2",
+   "vault": "Erc20CoinVault (RLS, older)",
+   "notes_before": 129,
+   "unspent_before": -72
+  },
+  {
+   "hash": "0x5edab5c3f6ca785c2f6f05c2b488681ba1c124f3d062f991ebcb2b923bf723d2",
+   "vault": "Erc20CoinVault (RLS)",
+   "notes_before": 386,
+   "unspent_before": 288
+  },
+  {
+   "hash": "0x53d9b60f5dca5a76b8eaf8e486b2545eb48936b96a4380ee1950a0a29030bd27",
+   "vault": "Erc20CoinVault (RLS, older)",
+   "notes_before": 127,
+   "unspent_before": -72
+  },
+  {
+   "hash": "0x53d9b60f5dca5a76b8eaf8e486b2545eb48936b96a4380ee1950a0a29030bd27",
+   "vault": "Erc20CoinVault (RLS)",
+   "notes_before": 384,
+   "unspent_before": 287
+  },
+  {
+   "hash": "0x8dccb631246529cac244fcabd01de321d44eeda6887eb95bd57f0eced106cf9c",
+   "vault": "SharedVault (USDr)",
+   "notes_before": 259,
+   "unspent_before": 178
+  },
+  {
+   "hash": "0xc8bca9085324b6464a3786c58754f9e2b4abf9ec95f5791933ffe99f3ee50b78",
+   "vault": "SharedVault (USDr)",
+   "notes_before": 256,
+   "unspent_before": 176
+  },
+  {
+   "hash": "0xc8bca9085324b6464a3786c58754f9e2b4abf9ec95f5791933ffe99f3ee50b78",
+   "vault": "Erc20CoinVault (RLS, older)",
+   "notes_before": 116,
+   "unspent_before": -63
+  },
+  {
+   "hash": "0x8b5c45f9eedcaceee1d55d3ed5ac9c472985c5498e9cdc7e46828ad5c35db0b7",
+   "vault": "SharedVault (USDr)",
+   "notes_before": 251,
+   "unspent_before": 172
+  },
+  {
+   "hash": "0x8b5c45f9eedcaceee1d55d3ed5ac9c472985c5498e9cdc7e46828ad5c35db0b7",
+   "vault": "Erc20CoinVault (RLS, older)",
+   "notes_before": 114,
+   "unspent_before": -63
+  },
+  {
+   "hash": "0x57c7ac7c957b928caf90884a9ec508d2d3c116f7acc07ca571f0b4171f50ceb2",
+   "vault": "SharedVault (USDr)",
+   "notes_before": 244,
+   "unspent_before": 167
+  },
+  {
+   "hash": "0x57c7ac7c957b928caf90884a9ec508d2d3c116f7acc07ca571f0b4171f50ceb2",
+   "vault": "Erc20CoinVault (RLS, older)",
+   "notes_before": 112,
+   "unspent_before": -63
+  },
+  {
+   "hash": "0x34f5a5b388f46c620649c6efcd062d1c11e4b95c204f23204bc4847fcc3a65ed",
+   "vault": "Erc20CoinVault (RLS, older)",
+   "notes_before": 110,
+   "unspent_before": -64
+  },
+  {
+   "hash": "0x34f5a5b388f46c620649c6efcd062d1c11e4b95c204f23204bc4847fcc3a65ed",
+   "vault": "SharedVault (USDr)",
+   "notes_before": 241,
+   "unspent_before": 167
+  },
+  {
+   "hash": "0xc5d3c9f800e9138fa2adfd4d37831c7343d0aa83395affc9389d7ceedb423ed8",
+   "vault": "SharedVault (USDr)",
+   "notes_before": 239,
+   "unspent_before": 166
+  },
+  {
+   "hash": "0xc5d3c9f800e9138fa2adfd4d37831c7343d0aa83395affc9389d7ceedb423ed8",
+   "vault": "Erc20CoinVault (RLS, older)",
+   "notes_before": 108,
+   "unspent_before": -64
+  },
+  {
+   "hash": "0xae308531595bade74fcb6de636aa09c741ab2e47bbbd244c6407aea17e639bd3",
+   "vault": "Erc20CoinVault (RLS, older)",
+   "notes_before": 82,
+   "unspent_before": -41
+  },
+  {
+   "hash": "0xae308531595bade74fcb6de636aa09c741ab2e47bbbd244c6407aea17e639bd3",
+   "vault": "Erc20CoinVault (RLS)",
+   "notes_before": 300,
+   "unspent_before": 237
+  },
+  {
+   "hash": "0x433a48757d5b29be079fd7e94f9f054b0ad41afcc86618bed82ddf3971023e5d",
+   "vault": "Erc20CoinVault (RLS, older)",
+   "notes_before": 80,
+   "unspent_before": -42
+  },
+  {
+   "hash": "0x433a48757d5b29be079fd7e94f9f054b0ad41afcc86618bed82ddf3971023e5d",
+   "vault": "Erc20CoinVault (RLS)",
+   "notes_before": 292,
+   "unspent_before": 232
+  },
+  {
+   "hash": "0x0a8a0fc55627a5875ae9acdce8285c3b2573d8447dec683d4c6bee554d4664d0",
+   "vault": "SharedVault (USDr)",
+   "notes_before": 233,
+   "unspent_before": 163
+  },
+  {
+   "hash": "0x948e74872398866a1d66df89648271b4e5ff7e49d3a0a89996678e81af141c47",
+   "vault": "Erc20CoinVault (RLS)",
+   "notes_before": 289,
+   "unspent_before": 230
+  },
+  {
+   "hash": "0xf5888c7ad60ab335aaaf9d33fbcce8214ba7f758800441bbe8326fe72f9c5b54",
+   "vault": "Erc20CoinVault (RLS, older)",
+   "notes_before": 41,
+   "unspent_before": -7
+  },
+  {
+   "hash": "0xf5888c7ad60ab335aaaf9d33fbcce8214ba7f758800441bbe8326fe72f9c5b54",
+   "vault": "Erc20CoinVault (RLS)",
+   "notes_before": 242,
+   "unspent_before": 204
+  },
+  {
+   "hash": "0x0b90a465dcf8dae9b72fcb2b1ae39f151a4d4a238f076278c18f27041db80999",
+   "vault": "Erc20CoinVault (RLS, older)",
+   "notes_before": 39,
+   "unspent_before": -7
+  },
+  {
+   "hash": "0x0b90a465dcf8dae9b72fcb2b1ae39f151a4d4a238f076278c18f27041db80999",
+   "vault": "Erc20CoinVault (RLS)",
+   "notes_before": 240,
+   "unspent_before": 203
+  },
+  {
+   "hash": "0x428908f684590fc0715f7a25fc34a22fb56036ef2ae0d48aad6599557aeac313",
+   "vault": "Erc20CoinVault (RLS, older)",
+   "notes_before": 37,
+   "unspent_before": -7
+  },
+  {
+   "hash": "0x428908f684590fc0715f7a25fc34a22fb56036ef2ae0d48aad6599557aeac313",
+   "vault": "Erc20CoinVault (RLS)",
+   "notes_before": 238,
+   "unspent_before": 202
+  },
+  {
+   "hash": "0x0b70df1440bbfb6ae886f4100c5952ae5f70dd514c2a3cdee6d8dde28604e5ff",
+   "vault": "Erc20CoinVault (RLS, older)",
+   "notes_before": 35,
+   "unspent_before": -7
+  },
+  {
+   "hash": "0x0b70df1440bbfb6ae886f4100c5952ae5f70dd514c2a3cdee6d8dde28604e5ff",
+   "vault": "Erc20CoinVault (RLS)",
+   "notes_before": 236,
+   "unspent_before": 201
+  },
+  {
+   "hash": "0x88569a91f3c4f6041bdb3e32c2094fe45c0a06313ed0ee75ca37664268cc7392",
+   "vault": "Erc20CoinVault (RLS, older)",
+   "notes_before": 33,
+   "unspent_before": -7
+  },
+  {
+   "hash": "0x88569a91f3c4f6041bdb3e32c2094fe45c0a06313ed0ee75ca37664268cc7392",
+   "vault": "Erc20CoinVault (RLS)",
+   "notes_before": 234,
+   "unspent_before": 200
+  },
+  {
+   "hash": "0xf6a0a435b578b936fa91b2ee1f8f2229fd6c0fcd18c89be4da0ab0926d3cf135",
+   "vault": "Erc20CoinVault (RLS, older)",
+   "notes_before": 31,
+   "unspent_before": -7
+  },
+  {
+   "hash": "0xf6a0a435b578b936fa91b2ee1f8f2229fd6c0fcd18c89be4da0ab0926d3cf135",
+   "vault": "Erc20CoinVault (RLS)",
+   "notes_before": 232,
+   "unspent_before": 199
+  },
+  {
+   "hash": "0xef3d32f79fceb7f0fb81580499bd412389d657e70a7a98a2a7fe2d704ee58bdc",
+   "vault": "SharedVault (USDr)",
+   "notes_before": 217,
+   "unspent_before": 157
+  },
+  {
+   "hash": "0x1dc46f13a71228eed6d914b51ec7e27543b50bea9f09414235cae0ec82181b8d",
+   "vault": "SharedVault (USDr)",
+   "notes_before": 212,
+   "unspent_before": 153
+  },
+  {
+   "hash": "0xa6afe26943aa6850f5703c9473c66c08dcc845282c1983ba439f7a21d70fbc50",
+   "vault": "Erc20CoinVault (RLS)",
+   "notes_before": 211,
+   "unspent_before": 187
+  },
+  {
+   "hash": "0xd66daf1d9fb7812ee171474cf3f9ed798d399dee33f2fb531a21435f9b059da6",
+   "vault": "SharedVault (USDr)",
+   "notes_before": 209,
+   "unspent_before": 152
+  },
+  {
+   "hash": "0x9dbb27212cec15bf5bcc41974ec08e69f913e0a2e70e5d0f82926f2bac836474",
+   "vault": "Erc20CoinVault (RLS)",
+   "notes_before": 208,
+   "unspent_before": 185
+  },
+  {
+   "hash": "0x6c6726f74180e47554473c0fdaf8c3700b9abea2c5fe9fe50fb52e7de99e2c84",
+   "vault": "Erc20CoinVault (RLS)",
+   "notes_before": 204,
+   "unspent_before": 182
+  }
+ ],
+ "link_rows": [
+  {
+   "unshield": "0xbf155739aecc093177762a8d79e2f784fad82d8a9328211c25798ca547d319ec",
+   "to": "0xca1131d9d1ccc8ddd34eb6d96d268593543abf7f",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xc2cac3bbf2a6a6c645d3dac7c98fd99b83d254af337694fee920cffb89e88c4d",
+   "to": "0xc35cffebb9de7d29e5e8f9449abc5651fcbb9832",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xd1e68ef070313185be89227c482e7a19c1b148c0904150e1eddbbdde44bb67b7",
+   "to": "0x38c1caa2698b02b514a1a38e7a387a87b7d83909",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xd34d7c6c0c811bb781a9b31e020403bed1bbe98e46b6074c727418562608b46e",
+   "to": "0xe1c41813478849e36221709840277f6555c8d7c3",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xcd57d6d42d91bb987f55697bea90f3ab931fb5087e6ce10ea32620d75f141b44",
+   "to": "0x6c0ce42fdc171f30d0d0954241455dd47359c956",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x63f8bb7a4598247c38d429fb1851be1205e48581ea10471e30c2388aecc708c4",
+   "to": "0x1b90cb5d9822e8e4b0067f3766267c4c3809fb1a",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x6936f77c008e130c4dc2af08cf0da2dea940a160c837475ae20cabf2ffae2fe3",
+   "to": "0xff026629adac34f7b51865cf7a0c826ce9713809",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xe94633ec95ec31041801e5c4d2b711ba0d2fc8c529ac8a56537ad655a9dbba96",
+   "to": "0x508ebe031757d14ed4be69850be4faf1e0e263bb",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x2ef0ca346c1c44780e98dd35a5f2e0f1ddd4787f7e9a1a47240831308c3a8111",
+   "to": "0x508ebe031757d14ed4be69850be4faf1e0e263bb",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x6cd125ee479c70562206e565fd791074d616243bfc42467dc9a3125a6fa9e776",
+   "to": "0x88ed4f7b5b45cbd88f7717f21ac726cae2101fa3",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xbbe06e110f952d47fcfed885ba8f7a887ec610ad2698af235b72cef547c03a73",
+   "to": "0x7ef7a95a7f319c37caf6b30575aeba9ec256c9ba",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x1adeb39461c359fbe9efff73d66f4401722e145472e55e34aa7ea928266bd7b8",
+   "to": "0x2facf80adb5aac3b4fec227dfe14aeec4781382b",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xd373f015cc7acb6d7dbb9c0697e7a8b03076588118c3b9268a1429b712b41ef7",
+   "to": "0x02279068c6436af531eff32525192500b9d2e356",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x5f83b6ca0f3972c5fda302d1f03d54ed1c429d35bd6ff1cdc20f76f17fe338d7",
+   "to": "0x833b0f542b03ef8b8f7166820472df9f7c6d32f7",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x786b4ed8c8275a4838515c6341ddb069dd2e295e0192ffec512699b9a7137378",
+   "to": "0x1aa87e4e5ca0bb0d2f5ed4520f55416efcf2c506",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x45cff23864bcf26f80e89ba0be4db5901a75b1ac1706f9885db3b57aa5a81600",
+   "to": "0x56e4e010313f01b61a47bfaa669c00e543bf6d9f",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xfb129d3e7f9d0ab589b09c22e00d5fa66f1ef550dea49d436bd067b425e8a2d5",
+   "to": "0x56e4e010313f01b61a47bfaa669c00e543bf6d9f",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xe66bb31adbd273338644ba54f866c442ea8b85f1369184b2a16b0aad9f79fb39",
+   "to": "0x56e4e010313f01b61a47bfaa669c00e543bf6d9f",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 47.3765,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x0830ef484263a4b0b6b7ae1a5e849656ae995c680b974456f588c5957d5c03eb",
+   "to": "0xc76cb595008784727bad2aa3c953c5f845a5f945",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xf8a52c97a27f61ea5e882c0e0ae2fcc046ebde54849ea16676803aa1007ce1be",
+   "to": "0xc76cb595008784727bad2aa3c953c5f845a5f945",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xffd7964b27a08aeb00a7a85881b11edac5a039517aff1dd8d7feb4a0796c9ddf",
+   "to": "0x2a57a2157e261e28d33b21797415e311f0430421",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x1a05aa14aa05b127bf99089ac8e7e5dad02f340506df15f3103355e6e8ec6b49",
+   "to": "0x2a57a2157e261e28d33b21797415e311f0430421",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x5681a04df78a1805af048a50eb7c347e8f018b47279811fb01dd679cb822442e",
+   "to": "0x9c85f5970c8fa47f80bba864dbd2aff89d644a35",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xf1e2585cde077c067d79cdb87a4c684cd72b145204d3d486b14f6a60a5824a61",
+   "to": "0x53fc98303c592e4a8854a62dd5c8794194b08d99",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x3c73ca4629dde7d9307b01a403581bb524952531d900704d110a0f75cad4dd14",
+   "to": "0x54579abe62f034f9ff3387e07e375e7a7b32ebe4",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xd63e93b04f322379e723cca221b8120ba2f2737cf65ee8daacb7d29624abc977",
+   "to": "0xc52e5c682fc0985300caee8baa3cbcd25613ef1e",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x9e1ae6fba999629b9e25aed1c73fccec414ede2b86244e470571b13d0c0b0f63",
+   "to": "0x0e4be7d2349ffb954578610caedd5f25918e5eb1",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x73b37dcc30185486d9a6d3418465ef1a57d9b444f114a0fcf2ce78da9d620119",
+   "to": "0x78a576c321dd82129c3a6df99ba5fd27fbc197c5",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x94066d4fc7faf043f3cb4500b6f195ef5c376cf590d3d6cab0de677493a30248",
+   "to": "0x741d522de704a40ed25aff4dfc74d653a2e500a2",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xede05b3153c8242a16a9a344aed68594ea5bbbf5cf442b1c057fb7776de091d1",
+   "to": "0xbcf939f7f13e055362f0f6970f592f1d756792d3",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 5.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xc4e7684eaefcf44e623aa196af6e0f44529d1204e30721a7e1c7e7b81416fffa",
+   "to": "0x7ab9b9b42c63dfdd2ef0f1e97d370831c931848b",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x98998fa3cf0023ab8074aaf202229e97cf0af262157a66dd491b1020e84f5f1c",
+   "to": "0xab4cbaff09765f240e781ebb3964c12e2363e2a6",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x9b27bdf59ca5e08a1736db2db4bec8c6e23cfceed29179d966ec0ef9c823f7b3",
+   "to": "0xae827b86f701526e47eba3da4dbd91003b8e6c62",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xe2846abdffd7a4c1d9cec5eeebe843801a1b09f7d7b02d8cdb8db16d3739cd9a",
+   "to": "0xae827b86f701526e47eba3da4dbd91003b8e6c62",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xcf2579ad9ed6fa065d7975ece20f354f7f401d0e1628f77a752df8013223827b",
+   "to": "0xa22116d566bd4487afee96e5fbb49c41a83e533e",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x6ee5148d64b9154b8f7f5240d6dfee44cab94d09984ce980de229934c4f74c6a",
+   "to": "0xa22116d566bd4487afee96e5fbb49c41a83e533e",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x00c8e5069ef94197b10dc00d8b55e4cb36e86d0f2d8c4097f9d1f524fae7614c",
+   "to": "0x8bb9fa3f1f97c7b3f579384140faf7841e0e8d7a",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x4cd173b7de6aa97f753c46c3712681d003aa5c5009d39f4611f963b4a78f6623",
+   "to": "0x218d2844bf0621fc47ebee6e1eee5db820d6c6b0",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xa234204a062b82be143329a4b5562adb016e54f49b8ea00bab77baf41ac0ad2a",
+   "to": "0x218d2844bf0621fc47ebee6e1eee5db820d6c6b0",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x28f954d00023e8ab5d109cd09780f8ffc4221c08c3d48224693c0e659c6653d3",
+   "to": "0x4a0ba44f855b594a840f647212c3fc29a8237234",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xb8e702a992c4a90a0a446ce844ce1b4fc054e01c087b9cd20ba73670937ad48a",
+   "to": "0x4a0ba44f855b594a840f647212c3fc29a8237234",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x7dad15b9457c045fd6d9e39df9836fd2862e8add2829a27affe7c78c18bda2ac",
+   "to": "0x4a0ba44f855b594a840f647212c3fc29a8237234",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x408f89bbfafbec9cb80d23aa3345bdff4e57a6cbb490de011adf5e7fe13b0ac0",
+   "to": "0x757aa76d01d70aef56d19462bcd6de0bad10d6e6",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x8996caacffe3e5352077e051ef4933ac6c882f8d9c403fdca829e7e0d13dd418",
+   "to": "0x757aa76d01d70aef56d19462bcd6de0bad10d6e6",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x7ec7d8f0701995b01f74f8618f041ecf441158384c4a972962101949538c6d78",
+   "to": "0x3288c484dc22665f844bc6ade306b277f80be23a",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xa403f7e8148e529f9073c7f6c217070e58daa105b209a78cb434c5a14ea0088b",
+   "to": "0x3288c484dc22665f844bc6ade306b277f80be23a",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x63a7fe5ee03d344323772ea0253a7af476fc5ca1f253153e9696dad74a673923",
+   "to": "0x0bc76718049ea2b2a53f68ed96374b8e699ee910",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x2579c164f72863b782a44e96d4001c0d8525592d89b9ca751bf11b4747681616",
+   "to": "0x42a4109a39c08ac437b5525b306bc02c40ab4597",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xd295b62b9cf8bb6fb3d90d8449534da7a7fd111c264d10db736f41efeacbc7d9",
+   "to": "0xd3b291ddf963bd633168e82440cf34a6825a8113",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x25cb92c3830f5b7f39e23fb22f917d790827cbf74be62c38a8aa9a7cba3e1f8b",
+   "to": "0x43b9f703657a1511d13bf3c449c569329468bdfd",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xf932328e562c82b03b018d4f7755e97f726076d9cbd37df82c68f39d769bbf28",
+   "to": "0x43b9f703657a1511d13bf3c449c569329468bdfd",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xf188471270430e9cb97debd0d9266e7e4d274e5ee03efe681a98958638531e9a",
+   "to": "0x05496d6b52bf56a384de543bb17abf894ad2ffea",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x287460678c3805a3170cee3889be469cdc64509f5e83cac5a347f4a51c17e457",
+   "to": "0x05496d6b52bf56a384de543bb17abf894ad2ffea",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xa6387c94185bbbf00b186b2e085dbd24c746fcec3df07da3fb6a8cfbe256f876",
+   "to": "0x05496d6b52bf56a384de543bb17abf894ad2ffea",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x70913b088b58181fc20e7f2db621ce8222f8fc4cbd35c90e03cd185f6774347c",
+   "to": "0xd0a9ff18544f8d74367c261629e7704978c2dfef",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xac5d4c8c58a2809c968303b78f141b9959fb0c35020482537a5b66ec01d8c86c",
+   "to": "0x9f621a176e256447a66d1a984645d811822bad0e",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x502194121b21430f5b023a66f1b0a1a4a97d752b8f30c5fac3f86b526e5f9574",
+   "to": "0xe2035416b75453ea79e28ceafa654d7112734ed4",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x879117ec82edf617bd06bbd041d0064d9de8c3d2ac174340e407f30abc25f3ff",
+   "to": "0xe2035416b75453ea79e28ceafa654d7112734ed4",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x7381e83d2be173a1e30d075e34920410ad829028e8ffdcfb966a2b8a601f8559",
+   "to": "0xe2035416b75453ea79e28ceafa654d7112734ed4",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x3d76f1f0015394195c5a5edb708a6627a37563b1705b8f5d3db7b0bfea2f5bdd",
+   "to": "0xe2035416b75453ea79e28ceafa654d7112734ed4",
+   "token": "0x07e17e17e17e17e17e17e17e17e17e17e17e17ea",
+   "amount": 500.0,
+   "matching_earlier_shields": 1,
+   "same_address_shield": false,
+   "minutes_since_latest_match": 275.6
+  },
+  {
+   "unshield": "0x51e1e0c1884600c315bac2e380c2d51837898fc8e8ca639a5630b78559fcb35e",
+   "to": "0x791cd398f95ce8b8d2bdc84977a5154b1ebf75f0",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x828e9d2288773db0b333c23a3833f849b21de4ad7f2b8217600c993dcc538728",
+   "to": "0x508ebe031757d14ed4be69850be4faf1e0e263bb",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x061b74370fab1c9e5b07c938d3dda84dd547ece92e9d08c038806fd4f8c12bd3",
+   "to": "0x591affd3631642b872c226d07976d7863cf7425c",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xcfe43c83c2d7093532c94b3a0c3ccb0b42afc8323f04808ef10ef20ab421f290",
+   "to": "0xdb1c58ad021eb60653db8479bda3add8e33f6bad",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x54fa943ae404df3607841feb4a248db05b528667020f2295b6f2f41e8babaae7",
+   "to": "0xdb1c58ad021eb60653db8479bda3add8e33f6bad",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xbb2345fceb9cebea52ebb180c3bd34de0a648d631311c5c928413c1740e42e47",
+   "to": "0x6c69ccf715b55aa98d46fac6e2ab37d4124acadc",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x87e56005078b11db4902b1adb334c31395bdcdc3532c01fdbdd593948232603a",
+   "to": "0xed56cf3a31a55f8c8b593bb567eda97b08aa5e28",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x99fa3d00e702bb163e49de4849e144a482a6859dfac1aa840d5e7d722fa2d4a6",
+   "to": "0xb8e76dcc737e5d6df0a42a51d1b4efdb0edd29bb",
+   "token": "0x07e17e17e17e17e17e17e17e17e17e17e17e17ea",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xb6d5257c5def789240a1b2400024daad335b2f2ab67d76404e8c01e41d4e8b1d",
+   "to": "0x0c7b84e313cd8dc291c489e00a21be82e731747a",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xe3c06d6b161c0ba83536f1261d74c29be619484f701d1ad8e6c7e1d26364be8c",
+   "to": "0x0c7b84e313cd8dc291c489e00a21be82e731747a",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x48f7ba9992a4123cb364ed210298a341d422ed1e137535d57e93e7bfbfb517ad",
+   "to": "0x930adccef2ed5a330a2eab4a3c2d2f992a1dc15d",
+   "token": "0x07e17e17e17e17e17e17e17e17e17e17e17e17ea",
+   "amount": 5000.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xfb0ba29913e2bf137b873d97d804152714d4bba5cb1e0f711d9d196117556587",
+   "to": "0xc35cffebb9de7d29e5e8f9449abc5651fcbb9832",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xb12192a0f3e6a096780e1ce89e9eb8f4b502da5adfe108e853054b465c739fc8",
+   "to": "0x741d522de704a40ed25aff4dfc74d653a2e500a2",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x43c617655a8fa6df52b58753987e235975befef351da5996139784de2d30ad4b",
+   "to": "0x741d522de704a40ed25aff4dfc74d653a2e500a2",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x07490725c456cd0bb79274f08a90f5274be92ae71b07d0feb28bcd65f7280c3b",
+   "to": "0x03f9864f879d78f948ae1e92953751f6efa060b9",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x952c50ff7b7020cce463e4be6026939f9ae57aa872395f48c1e210794863fd3a",
+   "to": "0xa4959b8ce3271e0854518a52d4cfc7187d7c5310",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x91ad4f645aefd5b3087a8c83c0f693e5fa1a30560b1feba0a86196e9a86c5239",
+   "to": "0x9c85f5970c8fa47f80bba864dbd2aff89d644a35",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x1251d542b0e69346a87e52b5eff7b116abb04df2a43729b7a36fd8549b94a171",
+   "to": "0x2b9eb65c4214aac867561201c6c103d927e09819",
+   "token": "0x07e17e17e17e17e17e17e17e17e17e17e17e17ea",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x5399a4fea12ae6800d52a105e46612947d96fe6f33cd24d04e05a769c8b80ea4",
+   "to": "0x14a5280cc4f54c061fb132d3808fc8d8b62d8ee2",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x844effe90bbbfd80f815903b466a81ab1d09afc146c5d53de522783624a63cfa",
+   "to": "0x14a5280cc4f54c061fb132d3808fc8d8b62d8ee2",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x2400af211f731414634f440c7f6bd5792fc73889c4a3f28cab4534a05b314b98",
+   "to": "0x3288c484dc22665f844bc6ade306b277f80be23a",
+   "token": "0x07e17e17e17e17e17e17e17e17e17e17e17e17ea",
+   "amount": 5000.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x4c5009c909636d4b4df8458847607a9522b4ae980f75341b8c5a0ca0472c47df",
+   "to": "0x85a0816bdcbe38740d15f7a5405fcb637ad9c3da",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x5745257008ac0247a2b8d0c5cc88e1c233d2d3c43d2f483a4e5f5f7ecb8b8d42",
+   "to": "0xcba8a56e3281af49f9f820ed36fedf1d624d3775",
+   "token": "0x07e17e17e17e17e17e17e17e17e17e17e17e17ea",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x35451886360a9bb2eabc24b70d04115be3a68e3d0d50814f85600689d60a0aa4",
+   "to": "0x70906c7db47a1229dc25b836ffd9ea26a72e8853",
+   "token": "0x07e17e17e17e17e17e17e17e17e17e17e17e17ea",
+   "amount": 2329.7792,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xb70b860a8db2bf1b1e81d8e51eb4465f8788d1b15c257a8f78442d05ef492612",
+   "to": "0x99d0c7c51f01f5376d3fa9426c7c4abd8e3fc504",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xf67274c529b90b2fb56c214c38c8d0869f058989a117ad5c01a6740a6c97623a",
+   "to": "0x08013bee6fa09d6987510145c534d148026113f8",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x9e10289cc80b3c45266b84d64ed914a3b9c03d5ed695417cb7365957d634a223",
+   "to": "0xe4ec3f27701388e37a53392973a3fe53bb1620ad",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xecab458f05444f26fb2c4cd2d825e656111aa1a6a64aaab21e8a2b76a4f31e5f",
+   "to": "0x02279068c6436af531eff32525192500b9d2e356",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x85555e45a4cabac1416d955f28735cf7f0953579b7f64859cd4424bc626a2542",
+   "to": "0x02279068c6436af531eff32525192500b9d2e356",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x2635742443472714967e74c413547d4c28c32ab9a9a1b54912cbc1f3c375ca0b",
+   "to": "0x05659426f9b16db6df31e6a3bf8256b4dbdf68d3",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xceb5d37d06f1018e547aab5effc2b41cb5df64fbac1cff11ccc1bc5bd3bdb38c",
+   "to": "0xd89d7da71e3d8563365ef05d2e4eac10d249c4d1",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x3525288992ea710f1940deca7300247e9c6ed819b899998649709b58bf4d33f1",
+   "to": "0x323ab4b14f4d9975ec04460d63d91a578f207f27",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x6c9bcf577879c6f78e5eebdd4fe467f404f529093b40defee1125b80f169a279",
+   "to": "0x2a57a2157e261e28d33b21797415e311f0430421",
+   "token": "0x07e17e17e17e17e17e17e17e17e17e17e17e17ea",
+   "amount": 5000.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x807490718bb6bd27f458970f9ea15a1a7b116d061872d9f2e37c2c72935457c3",
+   "to": "0x76d0e057dd63cf29f72b05b4e099d2e7e45db611",
+   "token": "0x07e17e17e17e17e17e17e17e17e17e17e17e17ea",
+   "amount": 1250.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x796755ccc7e6650ee2c4f3c4edac50f257cd1150e779ce402d87ca0d45b56e18",
+   "to": "0xe95930ccce2c007dee900605e020688d80c9fb8e",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x5def6d7954cca17979d5b8e142af1898cb375e4f189a74e6c99eb29e65649197",
+   "to": "0xe95930ccce2c007dee900605e020688d80c9fb8e",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xd3645540ac9273427a4b697ca43cba842c18a5afa37eaad1190161f8c0f3ca18",
+   "to": "0x757aa76d01d70aef56d19462bcd6de0bad10d6e6",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x63eb33e36e8515a191210db34e2d2813a8e3ed29dc9c388fa4e33229bcef0815",
+   "to": "0x757aa76d01d70aef56d19462bcd6de0bad10d6e6",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x2f77a87736e4a17eae2f14233882561c2131d9c458a0e7127b5562dae6cec9cf",
+   "to": "0x90ba441dc25dcdc77263061277410e7de91803d2",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x7dfbe191d240769d22e9b7ab7185fc195e0e8d0ef79c62ac3bf18f6bf94c2fef",
+   "to": "0x88ed4f7b5b45cbd88f7717f21ac726cae2101fa3",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x3199d95dd830fa175424cbe80797e94b0bab5b5e039a19580aa2a069208ae063",
+   "to": "0x5ce87b06f4ff25432624df6a5553c2437baa3479",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0xae933e7b7bf0fcbfeb9433644a774638abbf5124ce970490813bff50712784b1",
+   "to": "0x4463bea952b7399b5984cc4b0f1198bf22583324",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 2.0,
+   "matching_earlier_shields": 2,
+   "same_address_shield": false,
+   "minutes_since_latest_match": 24.9
+  },
+  {
+   "unshield": "0x71e43251b97f747aeb13e62b8d189fa7056d6b194e64dda8d0eb7b613d78c26f",
+   "to": "0x54579abe62f034f9ff3387e07e375e7a7b32ebe4",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x2c7b4875c30c3596e04f7618efccb7a9f7e2f9bfc8b6f8f418c32ac529254466",
+   "to": "0x6573390e91f22603ecaa21df7ac50288355ab233",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  },
+  {
+   "unshield": "0x5bf9402fc7fe40cd0faf11b88705ccda526f350240d2fd460c1ca6d3c3837bfe",
+   "to": "0x170b1953f5c4a2083e1e1841d91006a91c03fe9e",
+   "token": "0x0000000000000000000000000000000000000400",
+   "amount": 20.0,
+   "matching_earlier_shields": 0,
+   "same_address_shield": false,
+   "minutes_since_latest_match": null
+  }
+ ],
+ "anonymity_set_current_vaults": {
+  "payments": 44,
+  "notes_before_min": 204,
+  "notes_before_median": 270,
+  "unspent_before_min": 152,
+  "unspent_before_median": 200,
+  "note": "older RLS vault excluded: its event counts are inconsistent (more nullifiers than commitments), so its layout differs"
+ }
+}

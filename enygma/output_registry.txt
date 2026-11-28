@@ -1,5 +1,5 @@
-registered accounts                 552
-with an auditor copy of view key    552
+registered accounts                 553
+with an auditor copy of view key    553
 copy size (ML-KEM-768 ciphertext)   [1088] bytes
 auditor public key                  1184 bytes
 auditor accounts                    7
