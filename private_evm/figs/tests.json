@@ -1,0 +1,75 @@
+{
+ "commit": "ed88638",
+ "date": "2026-12-06",
+ "forge": "1.8.5",
+ "suites": 101,
+ "passed": 1168,
+ "failed": 0,
+ "skipped": 0,
+ "files": 101,
+ "areas": [
+  {
+   "area": "access-control",
+   "passed": 423,
+   "failed": 0,
+   "skipped": 0,
+   "files": 18
+  },
+  {
+   "area": "security",
+   "passed": 382,
+   "failed": 0,
+   "skipped": 0,
+   "files": 49
+  },
+  {
+   "area": "enygma",
+   "passed": 105,
+   "failed": 0,
+   "skipped": 0,
+   "files": 9
+  },
+  {
+   "area": "atomic",
+   "passed": 86,
+   "failed": 0,
+   "skipped": 0,
+   "files": 14
+  },
+  {
+   "area": "modules",
+   "passed": 58,
+   "failed": 0,
+   "skipped": 0,
+   "files": 5
+  },
+  {
+   "area": "template-registry",
+   "passed": 41,
+   "failed": 0,
+   "skipped": 0,
+   "files": 2
+  },
+  {
+   "area": "programmability-executor",
+   "passed": 37,
+   "failed": 0,
+   "skipped": 0,
+   "files": 2
+  },
+  {
+   "area": "tokens",
+   "passed": 24,
+   "failed": 0,
+   "skipped": 0,
+   "files": 1
+  },
+  {
+   "area": "smoke",
+   "passed": 12,
+   "failed": 0,
+   "skipped": 0,
+   "files": 1
+  }
+ ]
+}

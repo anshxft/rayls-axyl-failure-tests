@@ -1,0 +1,49 @@
+{
+ "chains": {
+  "rayls_mainnet": {
+   "chain_id": 72957,
+   "block": 15898760,
+   "block_hash": "19efaa6e25d1e06937d79b0a388effda5d0eab7f275d5a5eb92bca8659a7efd4",
+   "client": "1.5.3 (6611b476d571e09b10b7e580a82e218cd68696b0)",
+   "utc": "2026-12-06T08:59:58+00:00",
+   "matches_anvil_prague": "33/33",
+   "differs_from_anvil_prague": [],
+   "matches_anvil_osaka": "31/33",
+   "differs_from_anvil_osaka": [
+    "0x100 P256VERIFY",
+    "CLZ (Osaka)"
+   ],
+   "usdr_rows_pass": "4/4"
+  },
+  "rayls_testnet": {
+   "chain_id": 7295799,
+   "block": 27191092,
+   "block_hash": "60e8c2db7858f19b31b9488e6b930880f584c216a48e2d142ad64f092284d41c",
+   "client": "1.5.2 (08d5f4442b633a88e96ee80dca78d00613e4e943)",
+   "utc": "2026-12-06T08:59:35+00:00",
+   "matches_anvil_prague": "33/33",
+   "differs_from_anvil_prague": [],
+   "matches_anvil_osaka": "31/33",
+   "differs_from_anvil_osaka": [
+    "0x100 P256VERIFY",
+    "CLZ (Osaka)"
+   ],
+   "usdr_rows_pass": "4/4"
+  },
+  "eth_mainnet": {
+   "chain_id": 1,
+   "block": 26570109,
+   "block_hash": "ecca4dfb0c66d6cdb49c4120ac05f5e96f69a21733fa5c679b0cfc7fbe97c543",
+   "client": "Geth/v1.17.9-stable-9dffe6e9/linux-amd64/go1.25.14",
+   "utc": "2026-12-06T08:58:16+00:00",
+   "matches_anvil_prague": "31/33",
+   "differs_from_anvil_prague": [
+    "0x100 P256VERIFY",
+    "CLZ (Osaka)"
+   ],
+   "matches_anvil_osaka": "33/33",
+   "differs_from_anvil_osaka": [],
+   "usdr_rows_pass": "0/4"
+  }
+ }
+}

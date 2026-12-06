@@ -1,0 +1,23 @@
+name: verify private_evm
+on:
+  push:
+    paths: ["private_evm/**", ".github/workflows/verify-private-evm.yml"]
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: private_evm
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Checksums and every claim recomputed from the raw data
+        run: python verify_research.py --sums
+      - name: Verifier must reject 8 altered copies of the data
+        run: python test_verifier.py
+      - name: Saved blocks, receipts and code still match the live chains (read-only)
+        continue-on-error: true  # a public RPC outage should not turn the data checks red
+        run: python verify_live_chain.py

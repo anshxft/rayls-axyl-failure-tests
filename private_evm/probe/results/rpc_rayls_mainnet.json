@@ -1,0 +1,123 @@
+{
+ "label": "rayls_mainnet",
+ "rpc": "https://mainnet-rpc.rayls.com",
+ "block": 15897880,
+ "block_hash": "0xd5779710ab10af7b01c999d63697122012e7b7b1020b348d6bd477082113a533",
+ "utc": "2026-12-06T08:41:11+00:00",
+ "methods": [
+  {
+   "method": "web3_clientVersion",
+   "params": "[]",
+   "ok": true,
+   "result": "\"1.5.3 (6611b476d571e09b10b7e580a82e218cd68696b0)\""
+  },
+  {
+   "method": "net_version",
+   "params": "[]",
+   "ok": true,
+   "result": "\"72957\""
+  },
+  {
+   "method": "eth_chainId",
+   "params": "[]",
+   "ok": true,
+   "result": "\"0x11cfd\""
+  },
+  {
+   "method": "eth_syncing",
+   "params": "[]",
+   "ok": true,
+   "result": "false"
+  },
+  {
+   "method": "eth_gasPrice",
+   "params": "[]",
+   "ok": true,
+   "result": "\"0xb2d05e000\""
+  },
+  {
+   "method": "eth_maxPriorityFeePerGas",
+   "params": "[]",
+   "ok": true,
+   "result": "\"0x0\""
+  },
+  {
+   "method": "eth_blobBaseFee",
+   "params": "[]",
+   "ok": true,
+   "result": "\"0x1\""
+  },
+  {
+   "method": "eth_feeHistory",
+   "params": "[\"0x4\", \"0xf29518\", [25, 75]]",
+   "ok": true,
+   "result": "{\"baseFeePerGas\": [\"0xb2d05e000\", \"0xb2d05e000\", \"0xb2d05e000\", \"0xb2d05e000\", \"0xb2d05e000\"], \"gasUsedRatio\": [0.0, 0.0"
+  },
+  {
+   "method": "eth_getBalance",
+   "params": "[\"0x7E5F4552091A69125d5DfCb7b8C2659029395Bdf\", \"0xf29518\"]",
+   "ok": true,
+   "result": "\"0x0\""
+  },
+  {
+   "method": "eth_getTransactionCount",
+   "params": "[\"0x7E5F4552091A69125d5DfCb7b8C2659029395Bdf\", \"0xf29518\"]",
+   "ok": true,
+   "result": "\"0x0\""
+  },
+  {
+   "method": "eth_getBlockReceipts",
+   "params": "[\"0xf29518\"]",
+   "ok": true,
+   "result": "[]"
+  },
+  {
+   "method": "eth_getLogs",
+   "params": "[{\"fromBlock\": \"0xf29518\", \"toBlock\": \"0xf29518\"}]",
+   "ok": true,
+   "result": "[]"
+  },
+  {
+   "method": "eth_estimateGas",
+   "params": "[{\"from\": \"0x7E5F4552091A69125d5DfCb7b8C2659029395Bdf\", \"to\": \"0x7E5F4552091A691",
+   "ok": true,
+   "result": "\"0x5208\""
+  },
+  {
+   "method": "eth_createAccessList",
+   "params": "[{\"from\": \"0x7E5F4552091A69125d5DfCb7b8C2659029395Bdf\", \"to\": \"0x7E5F4552091A691",
+   "ok": true,
+   "result": "{\"accessList\": [], \"gasUsed\": \"0x5208\"}"
+  },
+  {
+   "method": "eth_getProof",
+   "params": "[\"0x7E5F4552091A69125d5DfCb7b8C2659029395Bdf\", [], \"0xf29518\"]",
+   "ok": false,
+   "result": "{\"code\": -32602, \"message\": \"distance to target block exceeds maximum proof window\"}"
+  },
+  {
+   "method": "eth_simulateV1",
+   "params": "[{\"blockStateCalls\": [{\"calls\": [{\"from\": \"0x7E5F4552091A69125d5DfCb7b8C26590293",
+   "ok": true,
+   "result": "[{\"hash\": \"0x3c7df12c2947ef84aadd474f3836e07aecdbbffab285256467a5c7cfe3c0ffc4\", \"parentHash\": \"0xd5779710ab10af7b01c999d"
+  },
+  {
+   "method": "eth_getUncleCountByBlockNumber",
+   "params": "[\"0xf29518\"]",
+   "ok": true,
+   "result": "\"0x0\""
+  },
+  {
+   "method": "net_listening",
+   "params": "[]",
+   "ok": true,
+   "result": "true"
+  },
+  {
+   "method": "net_peerCount",
+   "params": "[]",
+   "ok": true,
+   "result": "\"0xe\""
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "runs": {
+  "eth_mainnet": {
+   "name": "Ethereum mainnet",
+   "chain_id": 1,
+   "block": 26570109,
+   "client": "Geth/v1.17.9-stable-9dffe6e9/linux-amd64/go1.25.14",
+   "utc": "2026-12-06T08:58:16+00:00",
+   "cells": [
+    [
+     17,
+     17
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "rows_total": 37
+  },
+  "rayls_mainnet": {
+   "name": "Rayls mainnet",
+   "chain_id": 72957,
+   "block": 15898760,
+   "client": "1.5.3",
+   "utc": "2026-12-06T08:59:58+00:00",
+   "cells": [
+    [
+     17,
+     17
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     4,
+     4
+    ]
+   ],
+   "rows_total": 37
+  },
+  "rayls_testnet": {
+   "name": "Rayls testnet",
+   "chain_id": 7295799,
+   "block": 27191092,
+   "client": "1.5.2",
+   "utc": "2026-12-06T08:59:35+00:00",
+   "cells": [
+    [
+     17,
+     17
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     4,
+     4
+    ]
+   ],
+   "rows_total": 37
+  }
+ },
+ "groups": [
+  "Precompiles 0x01–0x11 (incl. KZG, BLS12-381)",
+  "Shanghai + Cancun opcodes (PUSH0, TSTORE, MCOPY, BLOBHASH, BLOBBASEFEE)",
+  "Block context opcodes (BASEFEE, CHAINID, PREVRANDAO, COINBASE, GASLIMIT)",
+  "24,576-byte contract deploys",
+  "24,577 / 32,768 / 49,152-byte contracts rejected (EIP-170)",
+  "Osaka additions: P256VERIFY (0x100), CLZ",
+  "USDr gas token readable as ERC-20 at 0x…0400"
+ ]
+}
