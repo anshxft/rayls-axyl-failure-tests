@@ -3,6 +3,18 @@
 Behaviour tests of a default permissioned Besu 26.11.3 network, run on 13 December 2026, plus the EVM probe used to compare it with Rayls.
 The other options in the article (Paladin, Prividium, Avalanche L1, Fabric, Corda, Canton, Rayls Private Network) are summarised from their own documentation and were **not** run here.
 
+## What are the alternatives to Hyperledger Besu for banks?
+
+As of 13 December 2026, the main alternatives to Hyperledger Besu for banks are Hyperledger Fabric, R3 Corda and Canton if you can leave the EVM, and Avalanche L1, ZKsync Prividium and Rayls if you want to stay close to it. If the missing piece is privacy, Paladin adds it beside a Besu node.
+
+**Is Hyperledger Besu being discontinued?** No. Version 26.11.3 was run here. Built-in private transactions (Tessera) and on-chain permissioning were [removed in release 25.6.0](https://github.com/besu-eth/besu/releases/tag/25.6.0).
+
+**What is the best alternative?** There is no single best one. For privacy on top of Besu, start with [Paladin](https://lfdt-paladin.github.io/paladin/head/architecture/overview/). For several institutions with their own ledgers and a supervisor, look at a [Rayls Private Network](https://docs.rayls.com/docs/evm-privacy). If Solidity is not needed, look at [Fabric](https://hyperledger-fabric.readthedocs.io/en/latest/private-data/private-data.html), [Corda](https://github.com/corda/corda) or [Canton](https://www.canton.network/protocol).
+
+**Is a permissioned Besu network private between its members?** Not by itself. In this test another member's node returned a 250,000-unit payment in full: sender, receiver, amount and balances.
+
+Only Besu and the Rayls public chain were run here. The other alternatives are described from their own documentation.
+
 ## Setup
 - Besu from the official Docker Hub image `hyperledger/besu:26.11.3` (manifest `sha256:e844a19927618817eef4c0b6ae7c2bd2c06f691b392168548a66f061bc196ed4`), run under WSL2.
 - 4 QBFT validators on one PC, 2 s block period, 4 s request timeout, local account and node allowlists, zero gas price, Prague rules.
