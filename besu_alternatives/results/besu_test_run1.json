@@ -1,0 +1,41 @@
+{
+ "utc": "2026-12-13T10:58:50+00:00",
+ "client": "besu/v26.11.3/linux-x86_64/openjdk-java-25",
+ "chain_id": 1337,
+ "start_block": 38,
+ "validators": 4,
+ "peers_node1": 3,
+ "listed_account_tx": {
+  "block": 39,
+  "status": 1
+ },
+ "unlisted_account_tx": {
+  "accepted": false,
+  "error": "{'code': -32007, 'message': 'Sender account not authorized to send transactions'}",
+  "balance_wei": "200000000000000000000"
+ },
+ "read_from_node4": {
+  "block": 42,
+  "sender": "0x7E5F4552091A69125d5DfCb7b8C2659029395Bdf",
+  "decoded_call": "transfer",
+  "receiver": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+  "amount": 250000,
+  "balance_sender": 750000,
+  "balance_receiver": 250000,
+  "events": 1
+ },
+ "unlisted_node": {
+  "peers": 0,
+  "height": 0,
+  "network_height": 67,
+  "node1_peers": 3
+ },
+ "fault_tolerance": {
+  "four_up_blocks_in_60s": 30,
+  "one_down_blocks_in_60s": 18,
+  "two_down_blocks_in_60s": 0,
+  "resumed": true,
+  "seconds_to_first_block_after_restart": 138
+ },
+ "end_block": 122
+}

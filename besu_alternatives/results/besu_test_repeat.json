@@ -1,0 +1,54 @@
+{
+ "utc": "2026-12-13T11:27:00+00:00",
+ "client": "besu/v26.11.3/linux-x86_64/openjdk-java-25",
+ "chain_id": 1337,
+ "start_block": 533,
+ "validators": 4,
+ "peers_node1": 3,
+ "listed_account_tx": {
+  "block": 535,
+  "status": 1
+ },
+ "unlisted_account_tx": {
+  "accepted": false,
+  "error": "{'code': -32007, 'message': 'Sender account not authorized to send transactions'}",
+  "balance_wei": "199999999999999999999"
+ },
+ "read_from_node4": {
+  "block": 538,
+  "sender": "0x7E5F4552091A69125d5DfCb7b8C2659029395Bdf",
+  "decoded_call": "transfer",
+  "receiver": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+  "amount": 250000,
+  "balance_sender": 750000,
+  "balance_receiver": 250000,
+  "events": 1
+ },
+ "allowlist_only_on_node4": {
+  "mined_block": 544,
+  "node1_has_it": true,
+  "status": 1,
+  "node1_direct_submit": "{'code': -32007, 'message': 'Sender account not authorized to send transactions'}"
+ },
+ "unlisted_node": {
+  "not_listed": {
+   "peers": 0,
+   "height": 468,
+   "network_height": 570
+  },
+  "after_listing": {
+   "synced": true,
+   "peers": 1,
+   "height": 574,
+   "network_height": 574
+  }
+ },
+ "fault_tolerance": {
+  "four_up_blocks_in_60s": 30,
+  "one_down_blocks_in_60s": 18,
+  "two_down_blocks_in_60s": 0,
+  "resumed": true,
+  "seconds_to_first_block_after_restart": 140
+ },
+ "end_block": 647
+}

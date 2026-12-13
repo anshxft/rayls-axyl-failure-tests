@@ -105,3 +105,7 @@ Read-only checks of Enygma Public, the shielded payments pilot on the Rayls Publ
 | Shielded sends, 0.11 to 0.15 USDr | see `enygma/bench_usdr.json` |
 
 Rerun: `python scan_relay.py && python analyze_scan.py && python analyze_privacy.py && python bench_usdr.py` (needs `web3`), then `python show_e.py tx|scan|registry|contracts`. Read the week 4 section of `CLAIMS_AND_LIMITS.md` before quoting any of these.
+
+## Week 6: Hyperledger Besu and its alternatives
+
+Behaviour tests of a permissioned four-validator Besu 26.11.3 network (who can send, who can join, who can read, one loosened allowlist, stopped validators) and the same EVM probe on Besu, Rayls mainnet and Rayls testnet. Scripts, raw results, claims and limits are in `besu_alternatives/`; `python check_numbers.py` recomputes the measured claims. The other options named in the article were not run.

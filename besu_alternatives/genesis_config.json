@@ -1,0 +1,14 @@
+{
+ "genesis": {
+  "config": {"chainId": 1337, "berlinBlock": 0, "londonBlock": 0, "shanghaiTime": 0, "cancunTime": 0, "pragueTime": 0, "zeroBaseFee": true,
+             "qbft": {"blockperiodseconds": 2, "epochlength": 30000, "requesttimeoutseconds": 4}},
+  "gasLimit": "0x1C9C380", "difficulty": "0x1", "baseFeePerGas": "0x0",
+  "mixHash": "0x63746963616c2062797a616e74696e65206661756c7420746f6c6572616e6365",
+  "alloc": {
+   "7E5F4552091A69125d5DfCb7b8C2659029395Bdf": {"balance": "0xad78ebc5ac6200000"},
+   "2B5AD5c4795c026514f8317c7a215E218DcCD6cF": {"balance": "0xad78ebc5ac6200000"},
+   "6813Eb9362372EEF6200f3b1dbC3f819671cBA69": {"balance": "0xad78ebc5ac6200000"}
+  }
+ },
+ "blockchain": {"nodes": {"generate": true, "count": 4}}
+}

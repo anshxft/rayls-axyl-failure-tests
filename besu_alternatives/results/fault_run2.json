@@ -1,0 +1,7 @@
+{
+ "four_up_blocks_in_60s": 30,
+ "one_down_blocks_in_60s": 18,
+ "two_down_blocks_in_60s": 0,
+ "resumed": true,
+ "seconds_to_first_block_after_restart": 136
+}

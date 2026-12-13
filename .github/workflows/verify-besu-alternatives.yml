@@ -1,0 +1,20 @@
+name: verify besu_alternatives
+on:
+  push:
+    paths: ["besu_alternatives/**", ".github/workflows/verify-besu-alternatives.yml"]
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: besu_alternatives
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Checksums
+        run: sha256sum -c SHA256SUMS.txt
+      - name: Every measured claim recomputed from the raw results
+        run: python check_numbers.py

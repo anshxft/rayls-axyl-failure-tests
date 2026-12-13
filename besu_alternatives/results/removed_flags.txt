@@ -1,0 +1,6 @@
+$ besu --privacy-enabled
+Unknown option: '--privacy-enabled'
+$ besu --permissions-nodes-contract-enabled
+Unknown option: '--permissions-nodes-contract-enabled'
+$ besu --permissions-accounts-contract-enabled
+Unknown option: '--permissions-accounts-contract-enabled'
