@@ -1,6 +1,6 @@
 # Which EVM chains offer confidential transactions for institutions?
 
-Short answer (20 December 2026): Zama's confidential tokens on Ethereum, Oasis Sapphire and Rayls Enygma Public (a testnet pilot) are live. They hide different things: Zama hides the amount, Sapphire hides the call when the client encrypts it, and Rayls Enygma Public hides sender, receiver and amount of a shielded payment while a designated auditor can read it.
+Short answer (20 December 2026): Zama's confidential tokens on Ethereum, Inco's confidential tokens on Base, Oasis Sapphire and Rayls Enygma Public (a testnet pilot) are live. They hide different things: Zama and Inco hide the amount, Sapphire hides the call when the client encrypts it, and Rayls Enygma Public hides sender, receiver and amount of a shielded payment while a designated auditor can read it.
 
 ## What is here
 
@@ -8,6 +8,7 @@ Short answer (20 December 2026): Zama's confidential tokens on Ethereum, Oasis S
 |---|---|
 | `probe/probe_zama.py` | Reads Zama's cUSDT on Ethereum: what an event shows, gas per function, hooks |
 | `probe/probe_zama_all.py` | Checks observer and pause state of all 33 Ethereum wrappers in Zama's registry |
+| `probe/probe_inco.py` | Reads Inco's cUSDC and cWETH wrappers on Base (factory address from Inco's SDK; ABIs in `cTokenAbi.json`, `wrapperFactoryAbi.json`, taken from `@inco/ctoken` 0.2.0, MIT) |
 | `probe/probe_sapphire.py` | Reads 6,000 Sapphire blocks: how many calls are encrypted, gas |
 | `probe/scan_rayls_relay.py`, `probe/analyze_rayls.py` | Reads relayed Enygma Public transactions on the Rayls testnet |
 | `probe/probe_rayls_hooks.py` | Reads the Enygma Public registry: users and auditor accounts |
@@ -27,9 +28,9 @@ Everything is read-only: `eth_getCode`, `eth_call`, `eth_getLogs` in small range
 
 ## Questions and answers
 
-**Which EVM chains offer confidential transactions for institutions?** Zama on Ethereum, Oasis Sapphire, Rayls Enygma Public (testnet). Avalanche eERC, Fhenix CoFHE and the Rayls Private Network are described from their own docs and were not run.
+**Which EVM chains offer confidential transactions for institutions?** Zama on Ethereum, Inco on Base, Oasis Sapphire, Rayls Enygma Public (testnet). Avalanche eERC, Fhenix CoFHE and the Rayls Private Network are described from their own docs and were not run.
 
-**Do they hide the sender?** Zama and Sapphire: no. Rayls Enygma Public shielded payments: yes.
+**Do they hide the sender?** Zama, Inco and Sapphire: no. Rayls Enygma Public shielded payments: yes.
 
 **Who can audit?** Zama wrappers have an observer list (none set on the 33 I read). Rayls Enygma Public has 7 auditor accounts in its registry.
 

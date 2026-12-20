@@ -5,6 +5,9 @@ from pathlib import Path
 R = Path(__file__).parent / "results"
 load = lambda n: json.loads((R / n).read_text(encoding="utf-8"))
 Z, ZA, S, RS, RH = load("zama_cusdt.json"), load("zama_all.json"), load("sapphire.json"), load("rayls_summary.json"), load("rayls_hooks.json")
+INC = load("inco.json")
+IW = INC["wrappers"][0]
+IT = IW["gas_by_function"]["confidentialTransfer(address,bytes)"]
 bad = []
 
 
@@ -36,5 +39,13 @@ check("rayls: 10 shield and 11 unshield events public", (RS["shield_events_publi
 check("rayls: median gas 2,043,023 shielded payment, 1,228,260 public send",
       (RS["gas_by_kind"]["shielded payment"]["median"], RS["gas_by_kind"]["public send"]["median"]) == (2043023, 1228260))
 check("rayls registry: 597 users, 7 auditor accounts, auditor key set", (RH["registered_users"], RH["auditor_accounts"], RH["auditor_public_key_set"]) == (597, 7, True))
+check("inco: factory from @inco/ctoken, wrapper matches, cUSDC on Base USDC",
+      INC["factory"] == "0x6f9a0ECD77C3Dade8Dc14a507cAbABFD746575f8" and IW["wrapper_factory_matches"] and IW["underlying"] == "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913")
+check("inco: 25 events over 800,040 blocks, amount is a handle in 25 of 25, parties indexed",
+      (IW["sample_events"], IW["log_blocks_scanned"], IW["amount_topics_full_width"], IW["amount_topics_small_integer"], IW["from_to_visible_in_every_event"]) == (25, 800040, 25, 0, True))
+check("inco: public inferred supply 81.85 cUSDC; cWETH wrapper has 0 events", round(IW["inferred_total_supply_public"] / 10 ** IW["decimals"], 2) == 81.85 and INC["wrappers"][1]["sample_events"] == 0)
+check("inco: confidentialTransfer median gas 496,300 (n=12)", (IT["median"], IT["n"]) == (496300, 12))
+check("inco: every one of the 12 transfers sent 1,000,000,000,000 wei as value", IW["value_wei_by_function"]["confidentialTransfer(address,bytes)"] == [1000000000000])
+check("inco: block list enforced, factory not paused, owner is a contract", INC["blocklist_enforced"] and not INC["factory_paused"] and INC["factory_owner_is_contract"])
 print("all measured claims hold" if not bad else f"{len(bad)} FAILED")
 raise SystemExit(bool(bad))

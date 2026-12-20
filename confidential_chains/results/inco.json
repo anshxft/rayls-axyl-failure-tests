@@ -1,0 +1,83 @@
+{
+ "chain": "Base mainnet",
+ "rpc": "https://base-rpc.publicnode.com",
+ "factory": "0x6f9a0ECD77C3Dade8Dc14a507cAbABFD746575f8",
+ "head_block": 72995877,
+ "taken_at_utc": "2026-12-20 17:59",
+ "factory_code_bytes": 109,
+ "factory_owner": "0x9eb3483532302ab76290bacf9d6dc4efd3fa0d1b",
+ "factory_owner_is_contract": true,
+ "blocklist_contract": "0xa316f751721236f089a559173d31d71109378e26",
+ "blocklist_contract_code_bytes": 1659,
+ "factory_paused": false,
+ "blocklist_enforced": true,
+ "wrappers": [
+  {
+   "underlying_symbol": "USDC",
+   "wrapper": "0xff49729d315d923739a6c3dd72fddf1f97a58647",
+   "wrapper_code_bytes": 229,
+   "name": "Confidential USD Coin",
+   "symbol": "cUSDC",
+   "decimals": 6,
+   "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+   "inferred_total_supply_public": 81849031,
+   "wrapper_factory_matches": true,
+   "log_blocks_scanned": 800040,
+   "sample_events": 25,
+   "amount_topics_small_integer": 0,
+   "amount_topics_full_width": 25,
+   "from_to_visible_in_every_event": true,
+   "mint_or_burn_events": 13,
+   "txs_checked": 25,
+   "gas_by_function": {
+    "wrap(address,uint256)": {
+     "n": 6,
+     "median": 369207,
+     "min": 369207,
+     "max": 374007
+    },
+    "confidentialTransfer(address,bytes)": {
+     "n": 12,
+     "median": 496300,
+     "min": 496258,
+     "max": 496342
+    },
+    "unwrap(address,uint256,uint256,uint256,(bytes32,bytes32),bytes[])": {
+     "n": 7,
+     "median": 497287,
+     "min": 480187,
+     "max": 497311
+    }
+   },
+   "value_wei_by_function": {
+    "confidentialTransfer(address,bytes)": [
+     1000000000000
+    ]
+   },
+   "value_wei_note": "read on the 12 direct confidentialTransfer txs of this window: every one sent 1,000,000,000,000 wei (0.000001 ETH)"
+  },
+  {
+   "underlying_symbol": "WETH",
+   "wrapper": "0xda71e87dccee79b6e5df65e21dd14cae5915c158",
+   "wrapper_code_bytes": 229,
+   "name": "Confidential Wrapped Ether",
+   "symbol": "cWETH",
+   "decimals": 18,
+   "underlying": "0x4200000000000000000000000000000000000006",
+   "inferred_total_supply_public": 0,
+   "wrapper_factory_matches": true,
+   "log_blocks_scanned": 800040,
+   "sample_events": 0,
+   "amount_topics_small_integer": 0,
+   "amount_topics_full_width": 0,
+   "from_to_visible_in_every_event": true,
+   "mint_or_burn_events": 0,
+   "txs_checked": 0,
+   "gas_by_function": {}
+  },
+  {
+   "underlying_symbol": "cbBTC",
+   "wrapper": null
+  }
+ ]
+}
