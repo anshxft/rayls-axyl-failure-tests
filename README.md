@@ -109,3 +109,7 @@ Rerun: `python scan_relay.py && python analyze_scan.py && python analyze_privacy
 ## Week 6: Hyperledger Besu and its alternatives
 
 Behaviour tests of a permissioned four-validator Besu 26.11.3 network (who can send, who can join, who can read, one loosened allowlist, stopped validators) and the same EVM probe on Besu, Rayls mainnet and Rayls testnet. Scripts, raw results, claims and limits are in `besu_alternatives/`; `python check_numbers.py` recomputes the measured claims. The other options named in the article were not run.
+
+## Week 7: confidential transactions on EVM chains
+
+Read-only checks of Zama's confidential USDT on Ethereum, Oasis Sapphire and Rayls Enygma Public (testnet): what an outsider can read, on-chain gas per transfer, and who can audit or stop it. Scripts, results, claims and limits are in `confidential_chains/`; `python check_numbers.py` checks the measured claims against the stored results. Avalanche eERC, Fhenix and the Rayls Private Network were not run.

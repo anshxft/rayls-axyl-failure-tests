@@ -1,0 +1,26 @@
+{
+ "chain": "Rayls testnet (Enygma Public)",
+ "rpc": "https://testnet-rpc.rayls.com",
+ "registry": "0xa473291ffb33e2276f364fae169f03c4406719e9",
+ "head_block": 29445549,
+ "taken_at_utc": "2026-12-20 15:52",
+ "registry_code_bytes": 170,
+ "registered_users": 597,
+ "registration_fee": 0,
+ "auditor_accounts": 7,
+ "auditor_public_key_set": true,
+ "is_auditor_of_first_listed": true,
+ "registry_functions_for_compliance": [
+  "addAuditor",
+  "auditorPublicKey",
+  "getAuditorAccounts",
+  "getAuditorEntry",
+  "giveAuditorKey",
+  "importAuditor",
+  "isAuditor",
+  "isRegistered",
+  "register",
+  "setAuditorPublicKey",
+  "unregister"
+ ]
+}

@@ -1,0 +1,20 @@
+name: verify confidential_chains
+on:
+  push:
+    paths: ["confidential_chains/**", ".github/workflows/verify-confidential-chains.yml"]
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: confidential_chains
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Checksums
+        run: sha256sum -c SHA256SUMS.txt
+      - name: Every measured claim checked against results
+        run: python check_numbers.py

@@ -1,0 +1,307 @@
+{
+ "source": "zama-ai/protocol-registry mainnet.md (Ethereum, CONFIDENTIAL_* wrappers)",
+ "taken_at_utc": "2026-12-20 15:54",
+ "wrappers": 33,
+ "with_observer": 0,
+ "paused": 0,
+ "unreadable": 0,
+ "rows": [
+  {
+   "registry_name": "CONFIDENTIAL_ARMCWBTC",
+   "address": "0xF921A5B0634f4236B21A4e948317abf9a2E86B6f",
+   "symbol": "carmcWBTC",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 94707907
+  },
+  {
+   "registry_name": "CONFIDENTIAL_ARMUSDCP",
+   "address": "0x2ebBd099f66b0ca94DD82B4c06fe3eEf6AFf853c",
+   "symbol": "carmUSDCp",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 15764989693
+  },
+  {
+   "registry_name": "CONFIDENTIAL_ARMUSDCS",
+   "address": "0x77F8207ee451441336538bA07a2F425780dED8DB",
+   "symbol": "carmUSDCs",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 253124500
+  },
+  {
+   "registry_name": "CONFIDENTIAL_ARMUSDTP",
+   "address": "0x63a60aCC304b84eF829b263f28e7b636Bf77d45A",
+   "symbol": "carmUSDTp",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 68509778
+  },
+  {
+   "registry_name": "CONFIDENTIAL_ARMUSDTS",
+   "address": "0xbaC6DeDf2C10D6D381F9DBd9EFd69D93FfCef50B",
+   "symbol": "carmUSDTs",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 24974555581
+  },
+  {
+   "registry_name": "CONFIDENTIAL_AUSD",
+   "address": "0xEa9A15A29DD180c40442142CaeEfC491d37bfDB2",
+   "symbol": "cAUSD",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 25179870757
+  },
+  {
+   "registry_name": "CONFIDENTIAL_BBQTGBP",
+   "address": "0xBA4cFF6ED6F7Cb2A58776dECa4E984b498446762",
+   "symbol": "cbbqTGBP",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 3783534820881
+  },
+  {
+   "registry_name": "CONFIDENTIAL_BBQUSDC",
+   "address": "0x501b014f86a73A7199E00cB31C0e9565Ac51e51B",
+   "symbol": "cbbqUSDC",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 513761032162
+  },
+  {
+   "registry_name": "CONFIDENTIAL_BBQUSDT",
+   "address": "0x80Ae7dbCe3c1696d3eeD04Ec8348c3C432322273",
+   "symbol": "cbbqUSDT",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 10454164358
+  },
+  {
+   "registry_name": "CONFIDENTIAL_BRON",
+   "address": "0x85dE671c3bec1aDeD752c3Cea943521181C826bc",
+   "symbol": "cBRON",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 10211032554582
+  },
+  {
+   "registry_name": "CONFIDENTIAL_EEARN",
+   "address": "0xCB3435eB17c3E78c79DF5896462fb85DFe640cd5",
+   "symbol": "ceEARN",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 0
+  },
+  {
+   "registry_name": "CONFIDENTIAL_FAUSDE",
+   "address": "0x76A3f985315aAc9789Cb5BF8A5bb83BFF55FD5a6",
+   "symbol": "cfAUSDe",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 4963545844
+  },
+  {
+   "registry_name": "CONFIDENTIAL_FCUSDT",
+   "address": "0xA28A369Df348ac232E4DAF7B0Ef90280d8707D7F",
+   "symbol": "cfcUSDT",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 12553806287468
+  },
+  {
+   "registry_name": "CONFIDENTIAL_NOPAL",
+   "address": "0xBf8E1DBD6564dccCCB81A23438a92794E129ECFf",
+   "symbol": "cnOPAL",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 3971402292855
+  },
+  {
+   "registry_name": "CONFIDENTIAL_NVHOME",
+   "address": "0xFcAbd11434e98cEDB57e4B3416189f600A509E2E",
+   "symbol": "cnvHOME",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 9921252
+  },
+  {
+   "registry_name": "CONFIDENTIAL_PAPY",
+   "address": "0x9ABb8f3dC2863B1F108DeD7ea41902fEF6732A8c",
+   "symbol": "cPAPY",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 3693659831
+  },
+  {
+   "registry_name": "CONFIDENTIAL_PENDLE",
+   "address": "0x8900123F7e17709C1D80eda1E611A9503Cf1B3df",
+   "symbol": "cPENDLE",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 23142184624
+  },
+  {
+   "registry_name": "CONFIDENTIAL_PENDLEUSDC",
+   "address": "0xb6e5299fc56053DD5440104Fd6Fd2A3CD064edbC",
+   "symbol": "cpendleUSDC",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 114141083136
+  },
+  {
+   "registry_name": "CONFIDENTIAL_PPLUS",
+   "address": "0xa7B2F4C31e71E4cD95e457EcbBaF4F7710AE3D2C",
+   "symbol": "cPPLUS",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 0
+  },
+  {
+   "registry_name": "CONFIDENTIAL_RE7COUSDC",
+   "address": "0xeFA9c986810E848aB3284dE7D19884E3096CC0E0",
+   "symbol": "cre7coUSDC",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 10105074441547
+  },
+  {
+   "registry_name": "CONFIDENTIAL_ROXCUSDC",
+   "address": "0xB1B18Ad1F16D744c470cb6B09Cb826AfFcc9EB30",
+   "symbol": "croxcUSDC",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 4035501032263
+  },
+  {
+   "registry_name": "CONFIDENTIAL_ROXUSDCY",
+   "address": "0x4FCCF8046FB7FB7AB76321BD39C27453e396B88f",
+   "symbol": "croxUSDCy",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 25111348749
+  },
+  {
+   "registry_name": "CONFIDENTIAL_SATCUSDC",
+   "address": "0x724E28b71C689B005fC245E047487a892c68bDB2",
+   "symbol": "csatcUSDC",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 6244993924327
+  },
+  {
+   "registry_name": "CONFIDENTIAL_STEAKCUSDC",
+   "address": "0x66Bf74E96900D1a19c7070D939D124f2F565C458",
+   "symbol": "csteakcUSDC",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 16624417331124
+  },
+  {
+   "registry_name": "CONFIDENTIAL_STEAKUSDT",
+   "address": "0x1F6A937119c0c34Db0a2c4F000386a3BfD4A9e73",
+   "symbol": "csteakUSDT",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 531499987961
+  },
+  {
+   "registry_name": "CONFIDENTIAL_TGBP",
+   "address": "0xa873750ccBafD5ec7Dd13bfD5237d7129832eDD9",
+   "symbol": "ctGBP",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 39181033112
+  },
+  {
+   "registry_name": "CONFIDENTIAL_USDC",
+   "address": "0xe978F22157048E5DB8E5d07971376e86671672B2",
+   "symbol": "cUSDC",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 3417441679553
+  },
+  {
+   "registry_name": "CONFIDENTIAL_USDT",
+   "address": "0xAe0207C757Aa2B4019Ad96edD0092ddc63EF0c50",
+   "symbol": "cUSDT",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 3928712850649
+  },
+  {
+   "registry_name": "CONFIDENTIAL_WBTC",
+   "address": "0xd86aE89C089B380f064Fe01899B4071F1eb6Bb3d",
+   "symbol": "cWBTC",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 1684420
+  },
+  {
+   "registry_name": "CONFIDENTIAL_WETH",
+   "address": "0xda9396b82634Ea99243cE51258B6A5Ae512D4893",
+   "symbol": "cWETH",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 1845209
+  },
+  {
+   "registry_name": "CONFIDENTIAL_XAUT",
+   "address": "0x73cc9aF9d6BEFdb3c3fAf8a5E8c05Cb95FdaEEf1",
+   "symbol": "cXAUt",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 22713
+  },
+  {
+   "registry_name": "CONFIDENTIAL_YZPRVT",
+   "address": "0x4Ee9f7127989cACE1929217190C098b7499e8d4E",
+   "symbol": "cyzPRVT",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 3413277275226
+  },
+  {
+   "registry_name": "CONFIDENTIAL_ZAMA",
+   "address": "0x80CB147Fd86dC6dEe3Eee7e4Cee33d1397d98071",
+   "symbol": "cZAMA",
+   "observers": 0,
+   "paused": false,
+   "decimals": 6,
+   "public_wrapped_supply_raw": 72894982469378
+  }
+ ]
+}

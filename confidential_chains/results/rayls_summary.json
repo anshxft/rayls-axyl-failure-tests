@@ -1,0 +1,69 @@
+{
+ "relayed_txs_ok": 31,
+ "blocks": [
+  29130406,
+  29391918
+ ],
+ "kinds": {
+  "unshield": 11,
+  "shield": 11,
+  "swap or DvP": 1,
+  "shielded payment": 5,
+  "public send": 3
+ },
+ "distinct_tx_senders": 1,
+ "tx_senders_that_are_registered_users": 0,
+ "registered_accounts": 597,
+ "registered_accounts_excluding_relayer_and_fee_receiver": 596,
+ "system_addresses": [
+  "0x1edb224cf8637f92efadaf47ef9e70c044d75584",
+  "0x57029f958917c80db8cce0ab02d380fe9778b6c3",
+  "0x71af09966cbed4434cca97c40fa38b8083548b95",
+  "0x97b5d78dbe06d8c8c843f87b5aa2d8587b890795",
+  "0x9c5ad5e5ea5b5910e7fd1e1cc7b70ce0e4bf06c2",
+  "0xa5f0c684eb49866a9f62f901cd85f98a19da0ac8",
+  "0xc4fb8dd9b7dfcdb77087557898deee94a715c349",
+  "0xeb3aa5e1e20e29c73148909d8582a41a32d68046"
+ ],
+ "taken_at_utc": "2026-12-20 15:52",
+ "gas_by_kind": {
+  "unshield": {
+   "n": 11,
+   "median": 2549821,
+   "min": 2142419,
+   "max": 2581446
+  },
+  "shield": {
+   "n": 11,
+   "median": 2323978,
+   "min": 214772,
+   "max": 2571020
+  },
+  "swap or DvP": {
+   "n": 1,
+   "median": 2163005,
+   "min": 2163005,
+   "max": 2163005
+  },
+  "shielded payment": {
+   "n": 5,
+   "median": 2043023,
+   "min": 1506112,
+   "max": 2456085
+  },
+  "public send": {
+   "n": 3,
+   "median": 1228260,
+   "min": 1205709,
+   "max": 1228268
+  }
+ },
+ "shielded_payments": 5,
+ "shielded_sent_by_user": 0,
+ "shielded_with_user_address_in_input": 0,
+ "shielded_with_user_in_transfers": 0,
+ "shield_events_public": 10,
+ "unshield_events_public": 11,
+ "unshields_matching_some_shield_amount": 4,
+ "unshields_matching_same_users_shield_amount": 2
+}

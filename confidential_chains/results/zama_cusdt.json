@@ -1,0 +1,65 @@
+{
+ "chain": "Ethereum mainnet",
+ "rpc": "https://ethereum-rpc.publicnode.com",
+ "log_rpc": "https://rpc.flashbots.net",
+ "address": "0xAe0207C757Aa2B4019Ad96edD0092ddc63EF0c50",
+ "head_block": 26672624,
+ "taken_at_utc": "2026-12-20 15:56",
+ "code_bytes_proxy": 170,
+ "implementation": "0x2abad2203eba104b52cf040cccfa100df15687f8",
+ "implementation_code_bytes": 22183,
+ "name": "Confidential USDT",
+ "symbol": "cUSDT",
+ "decimals": 6,
+ "underlying": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+ "rate": 1,
+ "owner": "0xb6d69d5f334d8b97b194617b53c6ab62f8681ef3",
+ "paused": false,
+ "observer_count": 0,
+ "inferred_total_supply_public": 3928712850649,
+ "confidential_total_supply_handle": "0xf82b047a527e22cb246118545123df1d7b647acb5dff00000000000000010500",
+ "max_total_supply": 18446744073709551615,
+ "is_blocked_zero_address": false,
+ "confidential_balance_of_zero_is_handle": "0x0000000000000000000000000000000000000000000000000000000000000000",
+ "log_blocks_scanned": 80040,
+ "log_windows": 40,
+ "sample_events": 408,
+ "txs_checked": 202,
+ "direct_transfer_txs": 35,
+ "selectors_seen": [
+  "0x2fb74e62",
+  "0xde642119"
+ ],
+ "gas_by_function": {
+  "confidentialTransferAndCall(address,bytes32,bytes,bytes)": {
+   "n": 17,
+   "median": 3330952,
+   "min": 2581507,
+   "max": 3334988
+  },
+  "confidentialTransfer(address,bytes32,bytes)": {
+   "n": 18,
+   "median": 568211,
+   "min": 568183,
+   "max": 593621
+  }
+ },
+ "selector_names": {
+  "0x2fb74e62": "confidentialTransfer(address,bytes32,bytes)",
+  "0xe064b9bb": "confidentialTransferFrom(address,address,bytes32,bytes)",
+  "0x5bebed7e": "confidentialTransfer(address,bytes32)",
+  "0xeb3155b5": "confidentialTransferFrom(address,address,bytes32)",
+  "0xbf376c7a": "wrap(address,uint256)",
+  "0x5bf4ef06": "unwrap(address,address,bytes32,bytes)",
+  "0x5bb67a05": "finalizeUnwrap(bytes32,uint64,bytes)"
+ },
+ "gas_median": 593621,
+ "gas_min": 568183,
+ "gas_max": 3334988,
+ "input_bytes_median": 388,
+ "amount_topics_small_integer": 0,
+ "amount_topics_full_width": 408,
+ "amount_topics_zero": 0,
+ "from_to_visible_in_every_event": true,
+ "mint_or_burn_events_in_sample": 178
+}

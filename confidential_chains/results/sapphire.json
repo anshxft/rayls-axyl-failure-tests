@@ -1,0 +1,31 @@
+{
+ "chain": "Oasis Sapphire mainnet",
+ "rpc": "https://sapphire.oasis.io",
+ "head_block": 17172672,
+ "taken_at_utc": "2026-12-20 16:08",
+ "chain_id": 23294,
+ "window_hours": 9.7,
+ "blocks_read": 6000,
+ "txs": 44,
+ "txs_with_calldata": 42,
+ "txs_with_encrypted_envelope": 13,
+ "txs_with_plain_calldata": 29,
+ "envelope_share_of_calls": 0.3095,
+ "plain_selectors_top": [
+  "0x00000000",
+  "0x3f182df4",
+  "0x59403b35",
+  "0xa21a9280"
+ ],
+ "distinct_senders": 6,
+ "distinct_receivers": 8,
+ "envelope_median_bytes": 440,
+ "value_nonzero_txs": 2,
+ "envelope_receipts_checked": 13,
+ "envelope_gas_median": 167854,
+ "envelope_gas_min": 54728,
+ "envelope_gas_max": 233212,
+ "envelope_txs_emitting_logs": 10,
+ "envelope_txs_status_ok": 13,
+ "envelope_from_to_present": true
+}
