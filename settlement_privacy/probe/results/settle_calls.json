@@ -1,0 +1,38 @@
+{
+ "chain": "Ethereum mainnet",
+ "token": "0xAe0207C757Aa2B4019Ad96edD0092ddc63EF0c50",
+ "head_block": 26706136,
+ "taken_at_utc": "2026-12-25 08:17",
+ "log_blocks_scanned": 120060,
+ "txs_seen": 287,
+ "call_txs_without_receipt": 0,
+ "direct_confidential_transfer_txs": 30,
+ "confidential_transfer_and_call_txs": 28,
+ "other_selector_txs": 229,
+ "call_targets": [
+  {
+   "target": "0x11c6acfd368ddfab97d15649eb8043c0197fac4c",
+   "txs": 28,
+   "status_ok": 28,
+   "code_bytes": 5696,
+   "is_contract": true,
+   "sourcify_name": "VaultBatcherConfidentialRouter",
+   "log_emitters_besides_cusdt": 7
+  }
+ ],
+ "log_shapes_from_other_contracts": {
+  "0xe2e1decee6e05ee246cd7c7f1337d25cdfd41dcbdcf8c57b61630be56cc7366a|topics=3|data_bytes=32": 1560,
+  "0x60be9d61aad849facc28c38b048cb5c4be3420b8fa2233e08cfa06be1b6d1c3e|topics=2|data_bytes=128": 484,
+  "0x063ccd1bba45151d91f6a418065047a3d048d058a922535747bb2b575a01d236|topics=2|data_bytes=96": 416,
+  "0xdb9050d65240431621d61d6f94b970e63f53a67a5766614ee6e5c5bbd41c8e2e|topics=2|data_bytes=128": 291,
+  "0x38c3a63c4230de5b741f494ffb54e3087104030279bc7bccee8ad9ad31712b21|topics=2|data_bytes=128": 210,
+  "0xeb6d37bd271abe1395b21d6d78f3487d6584862872c29ffd3f90736ee99b7393|topics=2|data_bytes=128": 193,
+  "0x5f8ebbb209d7895cbfe5cf5a2dfcaedee39eb27774f2986578a70eb7e43031e8|topics=3|data_bytes=32": 81,
+  "0xdc370db33589e73371dc3ee42c789c003d336eefcb7c3f56fe0f51ae5b1d9702|topics=2|data_bytes=512": 75,
+  "0xdc370db33589e73371dc3ee42c789c003d336eefcb7c3f56fe0f51ae5b1d9702|topics=2|data_bytes=448": 28,
+  "0xdc370db33589e73371dc3ee42c789c003d336eefcb7c3f56fe0f51ae5b1d9702|topics=2|data_bytes=480": 6
+ },
+ "call_txs_with_a_plain_erc20_transfer_log": 0,
+ "call_txs_total": 28,
+ "median_confidential_transfer_events_per_call_tx": 6
+}

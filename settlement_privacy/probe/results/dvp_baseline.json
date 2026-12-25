@@ -1,0 +1,18 @@
+{
+ "taken_at_utc": "2026-12-25 08:32",
+ "tests_passed": [
+  "test_either_leg_fails_then_nothing_moves",
+  "test_settle_and_what_an_outsider_reads"
+ ],
+ "values": {
+  "gas_settle": 104159,
+  "logs_total": 3,
+  "logs_with_plain_amount": 2,
+  "bankA_bond_before": 1000000,
+  "bankA_bond_after": 600000,
+  "bankB_deposit_before": 5000000,
+  "bankB_deposit_after": 4590000,
+  "first_logged_amount": 400000
+ },
+ "note": "mock tokens on a local chain; balances in whole tokens; gas is one PlainDvP.settle call"
+}

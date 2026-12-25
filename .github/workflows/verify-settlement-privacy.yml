@@ -1,0 +1,20 @@
+name: verify settlement_privacy
+on:
+  push:
+    paths: ["settlement_privacy/**", ".github/workflows/verify-settlement-privacy.yml"]
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: settlement_privacy
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Checksums
+        run: sha256sum -c SHA256SUMS.txt
+      - name: Every measured claim checked against results
+        run: python check_numbers.py
