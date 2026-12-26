@@ -32,6 +32,6 @@ Everything is read-only: `eth_getCode`, `eth_call`, `eth_getLogs` in small range
 
 **Do they hide the sender?** Zama, Inco and Sapphire: no. Rayls Enygma Public shielded payments: yes.
 
-**Who can audit?** Zama wrappers have an observer list (none set on the 33 I read). Rayls Enygma Public has 7 auditor accounts in its registry.
+**Who can audit?** Zama wrappers support an optional observer role (none of the 33 I read had one set). Rayls Enygma Public has 7 auditor accounts in its registry.
 
 More on Rayls: https://www.rayls.com/?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=alanxf

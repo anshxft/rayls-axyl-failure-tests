@@ -1,8 +1,12 @@
 {
- "taken_at_utc": "2026-12-25 08:32",
+ "taken_at_utc": "2026-12-25 11:42",
  "tests_passed": [
   "test_either_leg_fails_then_nothing_moves",
-  "test_settle_and_what_an_outsider_reads"
+  "test_settle_and_what_an_outsider_reads",
+  "test_commit_reveal_leaks_amount_in_settlement_calldata",
+  "test_private_keyword_does_not_hide_balance",
+  "test_salted_commitment_resists_the_same_search",
+  "test_unsalted_hash_is_brute_forced"
  ],
  "values": {
   "gas_settle": 104159,
@@ -12,7 +16,15 @@
   "bankA_bond_after": 600000,
   "bankB_deposit_before": 5000000,
   "bankB_deposit_after": 4590000,
-  "first_logged_amount": 400000
+  "first_logged_amount": 400000,
+  "reveal_settle_ok": 1,
+  "reveal_logs_total": 1,
+  "reveal_amount_decoded_from_calldata": 410000,
+  "private_keyword_value_read": 1234567,
+  "salted_search_trials": 1000000,
+  "salted_search_matches": 0,
+  "hash_bruteforce_found": 410000,
+  "hash_bruteforce_trials": 410000
  },
  "note": "mock tokens on a local chain; balances in whole tokens; gas is one PlainDvP.settle call"
 }
